@@ -1,0 +1,468 @@
+local function var_0_0()
+	return Lazy.Table.new({
+		[@x"0xE5A11FF57CF6F60F"] = function()
+			return LUI.AggregateDataSource.new(_DataSources[@x"0x2DA4734042348C9B"], {
+				_DataSources[@x"0x08A25107B54A1A2F"][@x"0x4580FAB03B7EB9C0"][@x"0x275BEA23DBA20E52"][@x"0x754E24E9E44E896F"]
+			}, {
+				@x"0x08A25107B54A1A2F",
+				@x"0x4580FAB03B7EB9C0",
+				@x"0x275BEA23DBA20E52",
+				@x"0xE5A11FF57CF6F60F"
+			}, WEAPON[@x"0x321D1672949E1C4C"][@x"0xB2CC78C23ACF02BD"](_DataSources[@x"0x08A25107B54A1A2F"][@x"0x4580FAB03B7EB9C0"][@x"0x275BEA23DBA20E52"][@x"0x754E24E9E44E896F"]), 16777215)
+		end,
+		[@x"0x80CC71E7505D0BB3"] = function()
+			return LUI.AggregateDataSource.new(_DataSources[@x"0x2DA4734042348C9B"], {
+				_DataSources[@x"0x08A25107B54A1A2F"][@x"0x4580FAB03B7EB9C0"][@x"0x275BEA23DBA20E52"][@x"0x8BE3F09FFEEBE452"]
+			}, {
+				@x"0x08A25107B54A1A2F",
+				@x"0x4580FAB03B7EB9C0",
+				@x"0x275BEA23DBA20E52",
+				@x"0x80CC71E7505D0BB3"
+			}, WEAPON[@x"0x9E83CE76CBDBDD73"](_DataSources[@x"0x08A25107B54A1A2F"][@x"0x4580FAB03B7EB9C0"][@x"0x275BEA23DBA20E52"][@x"0x8BE3F09FFEEBE452"], false), @a"0x0000000000000000")
+		end,
+		[@x"0x480FD48A3CBBAA07"] = function()
+			return LUI.AggregateDataSource.new(_DataSources[@x"0x2DA4734042348C9B"], {
+				_DataSources[@x"0x08A25107B54A1A2F"][@x"0x4580FAB03B7EB9C0"][@x"0x275BEA23DBA20E52"][@x"0xBB5531BC3A8722B5"]
+			}, {
+				@x"0x08A25107B54A1A2F",
+				@x"0x4580FAB03B7EB9C0",
+				@x"0x275BEA23DBA20E52",
+				@x"0x480FD48A3CBBAA07"
+			}, WEAPON[@x"0x23FD1BC4E708C126"](_DataSources[@x"0x08A25107B54A1A2F"][@x"0x4580FAB03B7EB9C0"][@x"0x275BEA23DBA20E52"][@x"0xBB5531BC3A8722B5"]), "")
+		end,
+		[@x"0xBB5531BC3A8722B5"] = function()
+			return LUI.DataSourceInControllerModel.new({
+				@x"0x08A25107B54A1A2F",
+				@x"0x4580FAB03B7EB9C0",
+				@x"0x275BEA23DBA20E52",
+				@x"0xBB5531BC3A8722B5"
+			}, "")
+		end,
+		[@x"0xD7CABCAF9F3F39D6"] = function()
+			return LUI.DataSourceInControllerModel.new({
+				@x"0x08A25107B54A1A2F",
+				@x"0x4580FAB03B7EB9C0",
+				@x"0x275BEA23DBA20E52",
+				@x"0xD7CABCAF9F3F39D6"
+			}, 0)
+		end,
+		[@x"0x93E759FFD9064A78"] = function()
+			return LUI.DataSourceInControllerModel.new({
+				@x"0x08A25107B54A1A2F",
+				@x"0x4580FAB03B7EB9C0",
+				@x"0x275BEA23DBA20E52",
+				@x"0x93E759FFD9064A78"
+			}, 0)
+		end,
+		[@x"0x56AAE13F246C14B9"] = function()
+			return (Lazy.Array.new(function(arg_9_0)
+				return Lazy.Table.new({
+					[@x"0x77F5C18E246C6638"] = function()
+						return LUI.LightFilterDataSource.new({
+							_DataSources[@x"0x08A25107B54A1A2F"][@x"0x4580FAB03B7EB9C0"][@x"0x275BEA23DBA20E52"][@x"0x56AAE13F246C14B9"][arg_9_0][@x"0xC4D5696D6CC12C2F"]
+						}, LOADOUT[@x"0x321D1672949E1C4C"][@x"0xC84CC59D843B77B6"](_DataSources[@x"0x08A25107B54A1A2F"][@x"0x4580FAB03B7EB9C0"][@x"0x275BEA23DBA20E52"][@x"0x56AAE13F246C14B9"][arg_9_0][@x"0xC4D5696D6CC12C2F"]), 16777215)
+					end,
+					[@x"0x200B683C98B9B2A3"] = function()
+						return LUI.DataSourceInControllerModel.new({
+							@x"0x08A25107B54A1A2F",
+							@x"0x4580FAB03B7EB9C0",
+							@x"0x275BEA23DBA20E52",
+							@x"0x56AAE13F246C14B9",
+							arg_9_0,
+							@x"0x200B683C98B9B2A3"
+						}, false)
+					end,
+					[@x"0x44B612BA739B38F0"] = function()
+						return LUI.DataSourceInControllerModel.new({
+							@x"0x08A25107B54A1A2F",
+							@x"0x4580FAB03B7EB9C0",
+							@x"0x275BEA23DBA20E52",
+							@x"0x56AAE13F246C14B9",
+							arg_9_0,
+							@x"0x44B612BA739B38F0"
+						}, true)
+					end,
+					[@x"0xC4D5696D6CC12C2F"] = function()
+						return LUI.DataSourceInControllerModel.new({
+							@x"0x08A25107B54A1A2F",
+							@x"0x4580FAB03B7EB9C0",
+							@x"0x275BEA23DBA20E52",
+							@x"0x56AAE13F246C14B9",
+							arg_9_0,
+							@x"0xC4D5696D6CC12C2F"
+						}, LOADOUT[@x"0xD3BEAC816949083D"][@x"0x90F727AFEE3760BA"])
+					end
+				})
+			end, {
+				[@x"0xB1E5E28E4479A274"] = function()
+					return LUI.DataSourceInControllerModel.new({
+						@x"0x08A25107B54A1A2F",
+						@x"0x4580FAB03B7EB9C0",
+						@x"0x275BEA23DBA20E52",
+						@x"0x56AAE13F246C14B9",
+						@x"0xB1E5E28E4479A274"
+					}, 1)
+				end,
+				[@x"0x3EB72F3D9E8EC417"] = function()
+					return LUI.ArrayDataSource.new(1, _DataSources[@x"0x08A25107B54A1A2F"][@x"0x4580FAB03B7EB9C0"][@x"0x275BEA23DBA20E52"][@x"0x56AAE13F246C14B9"], _DataSources[@x"0x08A25107B54A1A2F"][@x"0x4580FAB03B7EB9C0"][@x"0x275BEA23DBA20E52"][@x"0x56AAE13F246C14B9"][@x"0xB1E5E28E4479A274"])
+				end,
+				GetModel = function()
+					return function(arg_17_0, arg_17_1)
+						return LUI.DataSourceInControllerModel.new({
+							@x"0x08A25107B54A1A2F",
+							@x"0x4580FAB03B7EB9C0",
+							@x"0x275BEA23DBA20E52",
+							@x"0x56AAE13F246C14B9"
+						}):GetModel(arg_17_1)
+					end
+				end
+			}))
+		end,
+		[@x"0x511A0D02F93319BF"] = function()
+			return (Lazy.Array.new(function(arg_19_0)
+				return Lazy.Table.new({
+					[@x"0x77F5C18E246C6638"] = function()
+						return LUI.LightFilterDataSource.new({
+							_DataSources[@x"0x08A25107B54A1A2F"][@x"0x4580FAB03B7EB9C0"][@x"0x275BEA23DBA20E52"][@x"0x511A0D02F93319BF"][arg_19_0][@x"0xC4D5696D6CC12C2F"]
+						}, LOADOUT[@x"0x321D1672949E1C4C"][@x"0xC84CC59D843B77B6"](_DataSources[@x"0x08A25107B54A1A2F"][@x"0x4580FAB03B7EB9C0"][@x"0x275BEA23DBA20E52"][@x"0x511A0D02F93319BF"][arg_19_0][@x"0xC4D5696D6CC12C2F"]), 16777215)
+					end,
+					[@x"0x200B683C98B9B2A3"] = function()
+						return LUI.DataSourceInControllerModel.new({
+							@x"0x08A25107B54A1A2F",
+							@x"0x4580FAB03B7EB9C0",
+							@x"0x275BEA23DBA20E52",
+							@x"0x511A0D02F93319BF",
+							arg_19_0,
+							@x"0x200B683C98B9B2A3"
+						}, false)
+					end,
+					[@x"0x44B612BA739B38F0"] = function()
+						return LUI.DataSourceInControllerModel.new({
+							@x"0x08A25107B54A1A2F",
+							@x"0x4580FAB03B7EB9C0",
+							@x"0x275BEA23DBA20E52",
+							@x"0x511A0D02F93319BF",
+							arg_19_0,
+							@x"0x44B612BA739B38F0"
+						}, true)
+					end,
+					[@x"0xC4D5696D6CC12C2F"] = function()
+						return LUI.DataSourceInControllerModel.new({
+							@x"0x08A25107B54A1A2F",
+							@x"0x4580FAB03B7EB9C0",
+							@x"0x275BEA23DBA20E52",
+							@x"0x511A0D02F93319BF",
+							arg_19_0,
+							@x"0xC4D5696D6CC12C2F"
+						}, LOADOUT[@x"0xD3BEAC816949083D"][@x"0x90F727AFEE3760BA"])
+					end
+				})
+			end, {
+				[@x"0xB1E5E28E4479A274"] = function()
+					return LUI.DataSourceInControllerModel.new({
+						@x"0x08A25107B54A1A2F",
+						@x"0x4580FAB03B7EB9C0",
+						@x"0x275BEA23DBA20E52",
+						@x"0x511A0D02F93319BF",
+						@x"0xB1E5E28E4479A274"
+					}, 1)
+				end,
+				[@x"0x3EB72F3D9E8EC417"] = function()
+					return LUI.ArrayDataSource.new(1, _DataSources[@x"0x08A25107B54A1A2F"][@x"0x4580FAB03B7EB9C0"][@x"0x275BEA23DBA20E52"][@x"0x511A0D02F93319BF"], _DataSources[@x"0x08A25107B54A1A2F"][@x"0x4580FAB03B7EB9C0"][@x"0x275BEA23DBA20E52"][@x"0x511A0D02F93319BF"][@x"0xB1E5E28E4479A274"])
+				end,
+				GetModel = function()
+					return function(arg_27_0, arg_27_1)
+						return LUI.DataSourceInControllerModel.new({
+							@x"0x08A25107B54A1A2F",
+							@x"0x4580FAB03B7EB9C0",
+							@x"0x275BEA23DBA20E52",
+							@x"0x511A0D02F93319BF"
+						}):GetModel(arg_27_1)
+					end
+				end
+			}))
+		end,
+		[@x"0xEB2F993C8D2A9329"] = function()
+			return LUI.AggregateDataSource.new(_DataSources[@x"0x2DA4734042348C9B"], {
+				_DataSources[@x"0x08A25107B54A1A2F"][@x"0x4580FAB03B7EB9C0"][@x"0x275BEA23DBA20E52"][@x"0x754E24E9E44E896F"]
+			}, {
+				@x"0x08A25107B54A1A2F",
+				@x"0x4580FAB03B7EB9C0",
+				@x"0x275BEA23DBA20E52",
+				@x"0xEB2F993C8D2A9329"
+			}, WEAPON[@x"0x321D1672949E1C4C"][@x"0xB700A86B5A16B2B7"](_DataSources[@x"0x08A25107B54A1A2F"][@x"0x4580FAB03B7EB9C0"][@x"0x275BEA23DBA20E52"][@x"0x754E24E9E44E896F"]), 16777215)
+		end,
+		[@x"0xDD9206E93AE90E21"] = function()
+			return LUI.DataSourceInControllerModel.new({
+				@x"0x08A25107B54A1A2F",
+				@x"0x4580FAB03B7EB9C0",
+				@x"0x275BEA23DBA20E52",
+				@x"0xDD9206E93AE90E21"
+			}, "")
+		end,
+		[@x"0xF8A19F6D9AF2E954"] = function()
+			return LUI.AggregateDataSource.new(_DataSources[@x"0x2DA4734042348C9B"], {
+				_DataSources[@x"0x08A25107B54A1A2F"][@x"0x4580FAB03B7EB9C0"][@x"0x275BEA23DBA20E52"][@x"0xDD9206E93AE90E21"],
+				_DataSources[@x"0x08A25107B54A1A2F"][@x"0x4580FAB03B7EB9C0"][@x"0x275BEA23DBA20E52"][@x"0xE6142D1B63831A8C"]
+			}, {
+				@x"0x08A25107B54A1A2F",
+				@x"0x4580FAB03B7EB9C0",
+				@x"0x275BEA23DBA20E52",
+				@x"0xF8A19F6D9AF2E954"
+			}, WEAPON[@x"0x054A5E90FBA1F316"](_DataSources[@x"0x08A25107B54A1A2F"][@x"0x4580FAB03B7EB9C0"][@x"0x275BEA23DBA20E52"][@x"0xDD9206E93AE90E21"], _DataSources[@x"0x08A25107B54A1A2F"][@x"0x4580FAB03B7EB9C0"][@x"0x275BEA23DBA20E52"][@x"0xE6142D1B63831A8C"]), false)
+		end,
+		[@x"0xD11655952FCBAB9F"] = function()
+			return LUI.AggregateDataSource.new(_DataSources[@x"0x2DA4734042348C9B"], {
+				_DataSources[@x"0x08A25107B54A1A2F"][@x"0x4580FAB03B7EB9C0"][@x"0x275BEA23DBA20E52"][@x"0xDD9206E93AE90E21"]
+			}, {
+				@x"0x08A25107B54A1A2F",
+				@x"0x4580FAB03B7EB9C0",
+				@x"0x275BEA23DBA20E52",
+				@x"0xD11655952FCBAB9F"
+			}, WEAPON[@x"0x9D7392E7191D702A"](_DataSources[@x"0x08A25107B54A1A2F"][@x"0x4580FAB03B7EB9C0"][@x"0x275BEA23DBA20E52"][@x"0xDD9206E93AE90E21"]), "")
+		end,
+		[@x"0x5E1358FCEA78D808"] = function()
+			return LUI.AggregateDataSource.new(_DataSources[@x"0x2DA4734042348C9B"], {
+				_DataSources[@x"0x08A25107B54A1A2F"][@x"0x4580FAB03B7EB9C0"][@x"0x275BEA23DBA20E52"][@x"0xD11655952FCBAB9F"]
+			}, {
+				@x"0x08A25107B54A1A2F",
+				@x"0x4580FAB03B7EB9C0",
+				@x"0x275BEA23DBA20E52",
+				@x"0x5E1358FCEA78D808"
+			}, WEAPON[@x"0xAF549C9C98CCD233"](_DataSources[@x"0x08A25107B54A1A2F"][@x"0x4580FAB03B7EB9C0"][@x"0x275BEA23DBA20E52"][@x"0xD11655952FCBAB9F"]), "")
+		end,
+		[@x"0x24C182BBB4E01CCF"] = function()
+			return LUI.DataSourceInControllerModel.new({
+				@x"0x08A25107B54A1A2F",
+				@x"0x4580FAB03B7EB9C0",
+				@x"0x275BEA23DBA20E52",
+				@x"0x24C182BBB4E01CCF"
+			}, "")
+		end,
+		[@x"0x42FE2F87E431D171"] = require(@a"0x0042574F9C1FB837"),
+		[@x"0x919F853ACD491045"] = function()
+			return LUI.AggregateDataSource.new(_DataSources[@x"0x2DA4734042348C9B"], {
+				_DataSources[@x"0x08A25107B54A1A2F"][@x"0x4580FAB03B7EB9C0"][@x"0x275BEA23DBA20E52"][@x"0x8BE3F09FFEEBE452"]
+			}, {
+				@x"0x08A25107B54A1A2F",
+				@x"0x4580FAB03B7EB9C0",
+				@x"0x275BEA23DBA20E52",
+				@x"0x919F853ACD491045"
+			}, WEAPON[@x"0x9E83CE76CBDBDD73"](_DataSources[@x"0x08A25107B54A1A2F"][@x"0x4580FAB03B7EB9C0"][@x"0x275BEA23DBA20E52"][@x"0x8BE3F09FFEEBE452"], true), @a"0x0000000000000000")
+		end,
+		[@x"0x2D21D7CD66BD5A5D"] = function()
+			return LUI.AggregateDataSource.new(_DataSources[@x"0x2DA4734042348C9B"], {
+				_DataSources[@x"0x08A25107B54A1A2F"][@x"0x4580FAB03B7EB9C0"][@x"0x275BEA23DBA20E52"][@x"0xDD9206E93AE90E21"]
+			}, {
+				@x"0x08A25107B54A1A2F",
+				@x"0x4580FAB03B7EB9C0",
+				@x"0x275BEA23DBA20E52",
+				@x"0x2D21D7CD66BD5A5D"
+			}, WEAPON[@x"0x5E5C366A0C5A5D7C"](_DataSources[@x"0x08A25107B54A1A2F"][@x"0x4580FAB03B7EB9C0"][@x"0x275BEA23DBA20E52"][@x"0xDD9206E93AE90E21"], true), "")
+		end,
+		[@x"0x01C54A1E32EAA600"] = function()
+			return LUI.DataSourceInControllerModel.new({
+				@x"0x08A25107B54A1A2F",
+				@x"0x4580FAB03B7EB9C0",
+				@x"0x275BEA23DBA20E52",
+				@x"0x01C54A1E32EAA600"
+			}, 0)
+		end,
+		[@x"0x4B4FFE985EEB9202"] = function()
+			return LUI.DataSourceInControllerModel.new({
+				@x"0x08A25107B54A1A2F",
+				@x"0x4580FAB03B7EB9C0",
+				@x"0x275BEA23DBA20E52",
+				@x"0x4B4FFE985EEB9202"
+			}, 6)
+		end,
+		[@x"0x8BE3F09FFEEBE452"] = function()
+			return LUI.DataSourceInControllerModel.new({
+				@x"0x08A25107B54A1A2F",
+				@x"0x4580FAB03B7EB9C0",
+				@x"0x275BEA23DBA20E52",
+				@x"0x8BE3F09FFEEBE452"
+			}, "")
+		end,
+		[@x"0x5698ED991DD6EAEB"] = function()
+			return LUI.DataSourceInControllerModel.new({
+				@x"0x08A25107B54A1A2F",
+				@x"0x4580FAB03B7EB9C0",
+				@x"0x275BEA23DBA20E52",
+				@x"0x5698ED991DD6EAEB"
+			}, false)
+		end,
+		[@x"0xFE7381EDE5327E4A"] = function()
+			return LUI.DataSourceInControllerModel.new({
+				@x"0x08A25107B54A1A2F",
+				@x"0x4580FAB03B7EB9C0",
+				@x"0x275BEA23DBA20E52",
+				@x"0xFE7381EDE5327E4A"
+			}, @a"0x0000000000000000")
+		end,
+		[@x"0xB6785AF3D62691D0"] = function()
+			return LUI.DataSourceInControllerModel.new({
+				@x"0x08A25107B54A1A2F",
+				@x"0x4580FAB03B7EB9C0",
+				@x"0x275BEA23DBA20E52",
+				@x"0xB6785AF3D62691D0"
+			}, false)
+		end,
+		[@x"0xE6142D1B63831A8C"] = function()
+			return LUI.AggregateDataSource.new(_DataSources[@x"0x2DA4734042348C9B"], {
+				_DataSources[@x"0x08A25107B54A1A2F"][@x"0x4580FAB03B7EB9C0"][@x"0x275BEA23DBA20E52"][@x"0x8BE3F09FFEEBE452"],
+				_DataSources[@x"0x08A25107B54A1A2F"][@x"0x4580FAB03B7EB9C0"][@x"0xA55A4E6DE0BB623A"][@x"0xC4BCADBA8E631B86"]
+			}, {
+				@x"0x08A25107B54A1A2F",
+				@x"0x4580FAB03B7EB9C0",
+				@x"0x275BEA23DBA20E52",
+				@x"0xE6142D1B63831A8C"
+			}, WEAPON[@x"0x49774DD90DB1DADD"](_DataSources[@x"0x08A25107B54A1A2F"][@x"0x4580FAB03B7EB9C0"][@x"0x275BEA23DBA20E52"][@x"0x8BE3F09FFEEBE452"], _DataSources[@x"0x08A25107B54A1A2F"][@x"0x4580FAB03B7EB9C0"][@x"0xA55A4E6DE0BB623A"][@x"0xC4BCADBA8E631B86"]), false)
+		end,
+		[@x"0xFC57F3E2E9E44164"] = function()
+			return LUI.AggregateDataSource.new(_DataSources[@x"0x2DA4734042348C9B"], {
+				_DataSources[@x"0x95EE2F82995715A1"][@x"0x331408192FB5B5C6"][@x"0xE19EC7D571176E5F"][@x"0x94A506BB1BF31ADD"]
+			}, {
+				@x"0x08A25107B54A1A2F",
+				@x"0x4580FAB03B7EB9C0",
+				@x"0x275BEA23DBA20E52",
+				@x"0xFC57F3E2E9E44164"
+			}, FILTER[@x"0xD811AB92FB7509D3"][@x"0x53D09076908E3B1B"](_DataSources[@x"0x95EE2F82995715A1"][@x"0x331408192FB5B5C6"][@x"0xE19EC7D571176E5F"][@x"0x94A506BB1BF31ADD"], WEAPON[@x"0x9903C1F82A535E7A"][@x"0xBF31137FF783E939"]), false)
+		end,
+		[@x"0x697F701644C86AF5"] = function()
+			return LUI.DataSourceInControllerModel.new({
+				@x"0x08A25107B54A1A2F",
+				@x"0x4580FAB03B7EB9C0",
+				@x"0x275BEA23DBA20E52",
+				@x"0x697F701644C86AF5"
+			}, false)
+		end,
+		[@x"0xE8DDC90A9D7C709D"] = function()
+			return LUI.AggregateDataSource.new(_DataSources[@x"0x2DA4734042348C9B"], {
+				_DataSources[@x"0x08A25107B54A1A2F"][@x"0x4580FAB03B7EB9C0"][@x"0x275BEA23DBA20E52"][@x"0x67E336713B0FAF73"]
+			}, {
+				@x"0x08A25107B54A1A2F",
+				@x"0x4580FAB03B7EB9C0",
+				@x"0x275BEA23DBA20E52",
+				@x"0xE8DDC90A9D7C709D"
+			}, PROGRESSION[@x"0x321D1672949E1C4C"][@x"0x1ECC84A5FC79659F"](_DataSources[@x"0x08A25107B54A1A2F"][@x"0x4580FAB03B7EB9C0"][@x"0x275BEA23DBA20E52"][@x"0x67E336713B0FAF73"]), 0)
+		end,
+		[@x"0xE20AD0B59E69E3B5"] = function()
+			return LUI.AggregateDataSource.new(_DataSources[@x"0x2DA4734042348C9B"], {
+				_DataSources[@x"0x08A25107B54A1A2F"][@x"0x4580FAB03B7EB9C0"][@x"0x275BEA23DBA20E52"][@x"0xDD9206E93AE90E21"]
+			}, {
+				@x"0x08A25107B54A1A2F",
+				@x"0x4580FAB03B7EB9C0",
+				@x"0x275BEA23DBA20E52",
+				@x"0xE20AD0B59E69E3B5"
+			}, WEAPON[@x"0x4D15609AB5831BDA"](_DataSources[@x"0x08A25107B54A1A2F"][@x"0x4580FAB03B7EB9C0"][@x"0x275BEA23DBA20E52"][@x"0xDD9206E93AE90E21"]), @a"0x0000000000000000")
+		end,
+		[@x"0xDC39F961E63B80B7"] = require(@a"0x0A8E727D6B7CF6B5"),
+		[@x"0x754E24E9E44E896F"] = function()
+			return LUI.DataSourceFromOmnvar.new(@o"0x4CD8C06ECB8ADFA1", "")
+		end,
+		[@x"0x4721A00E3A6EE03B"] = function()
+			return LUI.AggregateDataSource.new(_DataSources[@x"0x2DA4734042348C9B"], {
+				_DataSources[@x"0x08A25107B54A1A2F"][@x"0x4580FAB03B7EB9C0"][@x"0x275BEA23DBA20E52"][@x"0xDD9206E93AE90E21"],
+				_DataSources[@x"0x08A25107B54A1A2F"][@x"0x4580FAB03B7EB9C0"][@x"0x275BEA23DBA20E52"][@x"0x3E86FC71FA8D4C9E"],
+				_DataSources[@x"0x08A25107B54A1A2F"][@x"0x4580FAB03B7EB9C0"][@x"0x275BEA23DBA20E52"][@x"0x697F701644C86AF5"],
+				_DataSources[@x"0x08A25107B54A1A2F"][@x"0x4580FAB03B7EB9C0"][@x"0x275BEA23DBA20E52"][@x"0xB6785AF3D62691D0"]
+			}, {
+				@x"0x08A25107B54A1A2F",
+				@x"0x4580FAB03B7EB9C0",
+				@x"0x275BEA23DBA20E52",
+				@x"0x4721A00E3A6EE03B"
+			}, WEAPON[@x"0x5A62FCA4356A6254"](_DataSources[@x"0x08A25107B54A1A2F"][@x"0x4580FAB03B7EB9C0"][@x"0x275BEA23DBA20E52"][@x"0xDD9206E93AE90E21"], _DataSources[@x"0x08A25107B54A1A2F"][@x"0x4580FAB03B7EB9C0"][@x"0x275BEA23DBA20E52"][@x"0x3E86FC71FA8D4C9E"], _DataSources[@x"0x08A25107B54A1A2F"][@x"0x4580FAB03B7EB9C0"][@x"0x275BEA23DBA20E52"][@x"0x697F701644C86AF5"], _DataSources[@x"0x08A25107B54A1A2F"][@x"0x4580FAB03B7EB9C0"][@x"0x275BEA23DBA20E52"][@x"0xB6785AF3D62691D0"]), false)
+		end,
+		[@x"0x3B80E9B890C2A036"] = function()
+			return LUI.AggregateDataSource.new(_DataSources[@x"0x2DA4734042348C9B"], {
+				_DataSources[@x"0x08A25107B54A1A2F"][@x"0x4580FAB03B7EB9C0"][@x"0x275BEA23DBA20E52"][@x"0xDC39F961E63B80B7"][@x"0x63A56EF37819B0CA"],
+				_DataSources[@x"0x08A25107B54A1A2F"][@x"0x4580FAB03B7EB9C0"][@x"0x275BEA23DBA20E52"][@x"0xDD9206E93AE90E21"],
+				_DataSources[@x"0x08A25107B54A1A2F"][@x"0x4580FAB03B7EB9C0"][@x"0x275BEA23DBA20E52"][@x"0x76A436FB7896F496"]
+			}, {
+				@x"0x08A25107B54A1A2F",
+				@x"0x4580FAB03B7EB9C0",
+				@x"0x275BEA23DBA20E52",
+				@x"0x3B80E9B890C2A036"
+			}, WEAPON[@x"0x841F38FDF620CF4C"](_DataSources[@x"0x08A25107B54A1A2F"][@x"0x4580FAB03B7EB9C0"][@x"0x275BEA23DBA20E52"][@x"0xDC39F961E63B80B7"][@x"0x63A56EF37819B0CA"], _DataSources[@x"0x08A25107B54A1A2F"][@x"0x4580FAB03B7EB9C0"][@x"0x275BEA23DBA20E52"][@x"0xDD9206E93AE90E21"], _DataSources[@x"0x08A25107B54A1A2F"][@x"0x4580FAB03B7EB9C0"][@x"0x275BEA23DBA20E52"][@x"0x76A436FB7896F496"]), false)
+		end,
+		[@x"0x098B8315E0F27897"] = function()
+			return LUI.AggregateDataSource.new(_DataSources[@x"0x2DA4734042348C9B"], {
+				_DataSources[@x"0x08A25107B54A1A2F"][@x"0x4580FAB03B7EB9C0"][@x"0x275BEA23DBA20E52"][@x"0x3B80E9B890C2A036"],
+				_DataSources[@x"0x08A25107B54A1A2F"][@x"0x4580FAB03B7EB9C0"][@x"0x275BEA23DBA20E52"][@x"0xE6142D1B63831A8C"]
+			}, {
+				@x"0x08A25107B54A1A2F",
+				@x"0x4580FAB03B7EB9C0",
+				@x"0x275BEA23DBA20E52",
+				@x"0x098B8315E0F27897"
+			}, FILTER[@x"0xE6F79719051FF286"](_DataSources[@x"0x08A25107B54A1A2F"][@x"0x4580FAB03B7EB9C0"][@x"0x275BEA23DBA20E52"][@x"0x3B80E9B890C2A036"], _DataSources[@x"0x08A25107B54A1A2F"][@x"0x4580FAB03B7EB9C0"][@x"0x275BEA23DBA20E52"][@x"0xE6142D1B63831A8C"]), false)
+		end,
+		[@x"0xFB9952ADF4020770"] = function()
+			return LUI.AggregateDataSource.new(_DataSources[@x"0x2DA4734042348C9B"], {
+				_DataSources[@x"0x08B06407B55677D4"][@x"0xC0D4D00A03D2CA3F"][@x"0x7DFC81ED9E0EB993"]
+			}, {
+				@x"0x08A25107B54A1A2F",
+				@x"0x4580FAB03B7EB9C0",
+				@x"0x275BEA23DBA20E52",
+				@x"0xFB9952ADF4020770"
+			}, WEAPON[@x"0x39082B6F1A2EF343"](_DataSources[@x"0x08B06407B55677D4"][@x"0xC0D4D00A03D2CA3F"][@x"0x7DFC81ED9E0EB993"], WEAPON[@x"0x9903C1F82A535E7A"][@x"0xBF31137FF783E939"]), "")
+		end,
+		[@x"0x26097CC14A9B6132"] = function()
+			return LUI.AggregateDataSource.new(_DataSources[@x"0x2DA4734042348C9B"], {
+				_DataSources[@x"0x08A25107B54A1A2F"][@x"0x4580FAB03B7EB9C0"][@x"0x275BEA23DBA20E52"][@x"0xFC57F3E2E9E44164"]
+			}, {
+				@x"0x08A25107B54A1A2F",
+				@x"0x4580FAB03B7EB9C0",
+				@x"0x275BEA23DBA20E52",
+				@x"0x26097CC14A9B6132"
+			}, WEAPON[@x"0x02489C3877DEFB5B"](_DataSources[@x"0x08A25107B54A1A2F"][@x"0x4580FAB03B7EB9C0"][@x"0x275BEA23DBA20E52"][@x"0xFC57F3E2E9E44164"]), false)
+		end,
+		[@x"0x1C58F7C9649C74C0"] = function()
+			return LUI.AggregateDataSource.new(_DataSources[@x"0x2DA4734042348C9B"], {
+				_DataSources[@x"0x08A25107B54A1A2F"][@x"0x4580FAB03B7EB9C0"][@x"0x275BEA23DBA20E52"][@x"0xD7CABCAF9F3F39D6"],
+				_DataSources[@x"0x08A25107B54A1A2F"][@x"0x4580FAB03B7EB9C0"][@x"0x275BEA23DBA20E52"][@x"0x93E759FFD9064A78"]
+			}, {
+				@x"0x08A25107B54A1A2F",
+				@x"0x4580FAB03B7EB9C0",
+				@x"0x275BEA23DBA20E52",
+				@x"0x1C58F7C9649C74C0"
+			}, Math[@x"0xE70BC3190530E654"](_DataSources[@x"0x08A25107B54A1A2F"][@x"0x4580FAB03B7EB9C0"][@x"0x275BEA23DBA20E52"][@x"0xD7CABCAF9F3F39D6"], _DataSources[@x"0x08A25107B54A1A2F"][@x"0x4580FAB03B7EB9C0"][@x"0x275BEA23DBA20E52"][@x"0x93E759FFD9064A78"]), 0)
+		end,
+		[@x"0x76A436FB7896F496"] = function()
+			return LUI.DataSourceInControllerModel.new({
+				@x"0x08A25107B54A1A2F",
+				@x"0x4580FAB03B7EB9C0",
+				@x"0x275BEA23DBA20E52",
+				@x"0x76A436FB7896F496"
+			}, 0)
+		end,
+		[@x"0x67E336713B0FAF73"] = function()
+			return LUI.AliasDataSource.new(_DataSources[@x"0x08A25107B54A1A2F"][@x"0x4580FAB03B7EB9C0"][@x"0x275BEA23DBA20E52"][@x"0xDD9206E93AE90E21"])
+		end,
+		[@x"0x3E86FC71FA8D4C9E"] = function()
+			return LUI.DataSourceInGlobalModel.new({
+				@x"0x08A25107B54A1A2F",
+				@x"0x4580FAB03B7EB9C0",
+				@x"0x275BEA23DBA20E52",
+				@x"0x3E86FC71FA8D4C9E"
+			}, WEAPON[@x"0x9903C1F82A535E7A"][@x"0xBF31137FF783E939"])
+		end,
+		GetModel = function()
+			return function(arg_58_0, arg_58_1)
+				return LUI.DataSourceInGlobalModel.new({
+					@x"0x08A25107B54A1A2F",
+					@x"0x4580FAB03B7EB9C0",
+					@x"0x275BEA23DBA20E52"
+				}):GetModel(arg_58_1)
+			end
+		end
+	})
+end
+
+DatasourceUtils[@x"0x7958D2D30FA3DF5A"](@a"0x29C9479451706030", var_0_0, {
+	@x"0x08A25107B54A1A2F",
+	@x"0x4580FAB03B7EB9C0",
+	@x"0x275BEA23DBA20E52"
+})
+
+return var_0_0

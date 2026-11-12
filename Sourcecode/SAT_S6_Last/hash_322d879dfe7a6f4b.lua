@@ -1,0 +1,9 @@
+THEMES.Z1 = {}
+THEMES.Z1.text = {
+	primaryText = COLORS[@x"0xBA3B1B608C233AEE"],
+	secondaryText = COLORS[@x"0xBA3B1B608C233AEE"],
+	buildNumber = COLORS[@x"0xBA3B1B608C233AEE"],
+	dedicatedServer = COLORS[@x"0xBA3B1B608C233AEE"],
+	overText = COLORS[@x"0xBA3B1B608C233AEE"],
+	offwhite = COLORS[@x"0xBA3B1B608C233AEE"]
+}

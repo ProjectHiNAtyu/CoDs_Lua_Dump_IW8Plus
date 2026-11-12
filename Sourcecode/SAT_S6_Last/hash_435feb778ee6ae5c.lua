@@ -1,0 +1,204 @@
+local function var_0_0()
+	return Lazy.Table.new({
+		[@x"0xAD271F21DCBC1573"] = function()
+			return LUI.AggregateDataSource.new(_DataSources[@x"0x2DA4734042348C9B"], {
+				_DataSources[@x"0x08A94A07B5502CF8"][@x"0xD2966C4E63CCEAA9"][@x"0xC95CE2C50688677E"][@x"0xA989DA7E689CCE13"],
+				_DataSources[@x"0x08A94A07B5502CF8"][@x"0xD2966C4E63CCEAA9"][@x"0xC95CE2C50688677E"][@x"0x52EE47F88ACEC3D5"]
+			}, {
+				@x"0x08A94A07B5502CF8",
+				@x"0xD2966C4E63CCEAA9",
+				@x"0xC95CE2C50688677E",
+				@x"0xAD271F21DCBC1573"
+			}, GameType[@x"0x2B1049D22203A8A8"](_DataSources[@x"0x08A94A07B5502CF8"][@x"0xD2966C4E63CCEAA9"][@x"0xC95CE2C50688677E"][@x"0xA989DA7E689CCE13"], _DataSources[@x"0x08A94A07B5502CF8"][@x"0xD2966C4E63CCEAA9"][@x"0xC95CE2C50688677E"][@x"0x52EE47F88ACEC3D5"]), "")
+		end,
+		[@x"0x35A8C02D97EFF587"] = function()
+			return LUI.AggregateDataSource.new(_DataSources[@x"0x2DA4734042348C9B"], {
+				_DataSources[@x"0x08A94A07B5502CF8"][@x"0xD2966C4E63CCEAA9"][@x"0xC95CE2C50688677E"][@x"0xA989DA7E689CCE13"]
+			}, {
+				@x"0x08A94A07B5502CF8",
+				@x"0xD2966C4E63CCEAA9",
+				@x"0xC95CE2C50688677E",
+				@x"0x35A8C02D97EFF587"
+			}, GameType[@x"0xE6EF28CEEEC50F7A"](_DataSources[@x"0x08A94A07B5502CF8"][@x"0xD2966C4E63CCEAA9"][@x"0xC95CE2C50688677E"][@x"0xA989DA7E689CCE13"]), "")
+		end,
+		[@x"0x2136F7068543537D"] = function()
+			return LUI.DataSourceFromOmnvar.new(@o"0xD2423837E52E786C", 0)
+		end,
+		[@x"0x3F0D2B2C0DAFB0A5"] = function()
+			return LUI.AggregateDataSource.new(_DataSources[@x"0x2DA4734042348C9B"], {
+				_DataSources[@x"0x08A94A07B5502CF8"][@x"0xD2966C4E63CCEAA9"][@x"0xC95CE2C50688677E"][@x"0x2136F7068543537D"],
+				_DataSources[@x"0x08A94A07B5502CF8"][@x"0xD2966C4E63CCEAA9"][@x"0xC95CE2C50688677E"][@x"0xA614CC2C4E83A7A4"],
+				_DataSources[@x"0x08A94A07B5502CF8"][@x"0xD2966C4E63CCEAA9"][@x"0xC95CE2C50688677E"][@x"0x52EE47F88ACEC3D5"],
+				_DataSources[@x"0x08A94A07B5502CF8"][@x"0xD2966C4E63CCEAA9"][@x"0xC95CE2C50688677E"][@x"0x18E10DF87C13050B"]
+			}, {
+				@x"0x08A94A07B5502CF8",
+				@x"0xD2966C4E63CCEAA9",
+				@x"0xC95CE2C50688677E",
+				@x"0x3F0D2B2C0DAFB0A5"
+			}, GameType[@x"0x444AAD0FFDE1ACE0"](_DataSources[@x"0x08A94A07B5502CF8"][@x"0xD2966C4E63CCEAA9"][@x"0xC95CE2C50688677E"][@x"0x2136F7068543537D"], _DataSources[@x"0x08A94A07B5502CF8"][@x"0xD2966C4E63CCEAA9"][@x"0xC95CE2C50688677E"][@x"0xA614CC2C4E83A7A4"], _DataSources[@x"0x08A94A07B5502CF8"][@x"0xD2966C4E63CCEAA9"][@x"0xC95CE2C50688677E"][@x"0x52EE47F88ACEC3D5"], _DataSources[@x"0x08A94A07B5502CF8"][@x"0xD2966C4E63CCEAA9"][@x"0xC95CE2C50688677E"][@x"0x18E10DF87C13050B"]), "")
+		end,
+		[@x"0x06E831B1EDEDE11F"] = function()
+			return LUI.AggregateDataSource.new(_DataSources[@x"0xEFBB8966A371988E"], {
+				_DataSources[@x"0x08A94A07B5502CF8"][@x"0xD2966C4E63CCEAA9"][@x"0xC95CE2C50688677E"][@x"0x2136F7068543537D"]
+			}, {
+				@x"0x08A94A07B5502CF8",
+				@x"0xD2966C4E63CCEAA9",
+				@x"0xC95CE2C50688677E",
+				@x"0x06E831B1EDEDE11F"
+			}, GameType[@x"0x71747E0866EE2474"](_DataSources[@x"0x08A94A07B5502CF8"][@x"0xD2966C4E63CCEAA9"][@x"0xC95CE2C50688677E"][@x"0x2136F7068543537D"]), "")
+		end,
+		[@x"0x4AEF9358DA650B38"] = function()
+			return LUI.AggregateDataSource.new(_DataSources[@x"0x2DA4734042348C9B"], {
+				_DataSources[@x"0x08A94A07B5502CF8"][@x"0xD2966C4E63CCEAA9"][@x"0xC95CE2C50688677E"][@x"0xAD271F21DCBC1573"]
+			}, {
+				@x"0x08A94A07B5502CF8",
+				@x"0xD2966C4E63CCEAA9",
+				@x"0xC95CE2C50688677E",
+				@x"0x4AEF9358DA650B38"
+			}, GameType[@x"0xDCE3C53302036EB4"](_DataSources[@x"0x08A94A07B5502CF8"][@x"0xD2966C4E63CCEAA9"][@x"0xC95CE2C50688677E"][@x"0xAD271F21DCBC1573"]), "")
+		end,
+		[@x"0xB7BFB9E9C5A3A02A"] = function()
+			return LUI.AggregateDataSource.new(_DataSources[@x"0x2DA4734042348C9B"], {
+				_DataSources[@x"0x08A94A07B5502CF8"][@x"0xD2966C4E63CCEAA9"][@x"0xC95CE2C50688677E"][@x"0x35A8C02D97EFF587"]
+			}, {
+				@x"0x08A94A07B5502CF8",
+				@x"0xD2966C4E63CCEAA9",
+				@x"0xC95CE2C50688677E",
+				@x"0xB7BFB9E9C5A3A02A"
+			}, GameType[@x"0x716EC6397CB0B186"](_DataSources[@x"0x08A94A07B5502CF8"][@x"0xD2966C4E63CCEAA9"][@x"0xC95CE2C50688677E"][@x"0x35A8C02D97EFF587"]), "")
+		end,
+		[@x"0xDC202CAE59BE688C"] = function()
+			return (Lazy.Array.new(function(arg_10_0)
+				return LUI.DataSourceInControllerModel.new({
+					@x"0x08A94A07B5502CF8",
+					@x"0xD2966C4E63CCEAA9",
+					@x"0xC95CE2C50688677E",
+					@x"0xDC202CAE59BE688C",
+					arg_10_0
+				}, "")
+			end, {
+				[@x"0xB1E5E28E4479A274"] = function()
+					return LUI.DataSourceInControllerModel.new({
+						@x"0x08A94A07B5502CF8",
+						@x"0xD2966C4E63CCEAA9",
+						@x"0xC95CE2C50688677E",
+						@x"0xDC202CAE59BE688C",
+						@x"0xB1E5E28E4479A274"
+					}, 1)
+				end,
+				[@x"0x3EB72F3D9E8EC417"] = function()
+					return LUI.ArrayDataSource.new(1, _DataSources[@x"0x08A94A07B5502CF8"][@x"0xD2966C4E63CCEAA9"][@x"0xC95CE2C50688677E"][@x"0xDC202CAE59BE688C"], _DataSources[@x"0x08A94A07B5502CF8"][@x"0xD2966C4E63CCEAA9"][@x"0xC95CE2C50688677E"][@x"0xDC202CAE59BE688C"][@x"0xB1E5E28E4479A274"])
+				end,
+				GetModel = function()
+					return function(arg_14_0, arg_14_1)
+						return LUI.DataSourceInControllerModel.new({
+							@x"0x08A94A07B5502CF8",
+							@x"0xD2966C4E63CCEAA9",
+							@x"0xC95CE2C50688677E",
+							@x"0xDC202CAE59BE688C"
+						}):GetModel(arg_14_1)
+					end
+				end
+			}))
+		end,
+		[@x"0x4216B73A9D2B8579"] = function()
+			return LUI.DataSourceFromOmnvar.new(@o"0x15154FE53BE80305", false)
+		end,
+		[@x"0xA989DA7E689CCE13"] = function()
+			return LUI.AggregateDataSource.new(_DataSources[@x"0x2DA4734042348C9B"], {
+				_DataSources[@x"0x08A94A07B5502CF8"][@x"0xD2966C4E63CCEAA9"][@x"0xC95CE2C50688677E"][@x"0x2136F7068543537D"],
+				_DataSources[@x"0x08A94A07B5502CF8"][@x"0xD2966C4E63CCEAA9"][@x"0xC95CE2C50688677E"][@x"0x4216B73A9D2B8579"],
+				_DataSources[@x"0x08A94A07B5502CF8"][@x"0xD2966C4E63CCEAA9"][@x"0xC95CE2C50688677E"][@x"0x18E10DF87C13050B"]
+			}, {
+				@x"0x08A94A07B5502CF8",
+				@x"0xD2966C4E63CCEAA9",
+				@x"0xC95CE2C50688677E",
+				@x"0xA989DA7E689CCE13"
+			}, GameType[@x"0xD7445819D7BFF735"](_DataSources[@x"0x08A94A07B5502CF8"][@x"0xD2966C4E63CCEAA9"][@x"0xC95CE2C50688677E"][@x"0x2136F7068543537D"], _DataSources[@x"0x08A94A07B5502CF8"][@x"0xD2966C4E63CCEAA9"][@x"0xC95CE2C50688677E"][@x"0x4216B73A9D2B8579"], _DataSources[@x"0x08A94A07B5502CF8"][@x"0xD2966C4E63CCEAA9"][@x"0xC95CE2C50688677E"][@x"0x18E10DF87C13050B"]), false)
+		end,
+		[@x"0xA614CC2C4E83A7A4"] = function()
+			return LUI.DataSourceFromOmnvar.new(@o"0x043F96DAAD8CBC55", false)
+		end,
+		[@x"0x6ADE22482948987A"] = function()
+			return LUI.DataSourceInControllerModel.new({
+				@x"0x08A94A07B5502CF8",
+				@x"0xD2966C4E63CCEAA9",
+				@x"0xC95CE2C50688677E",
+				@x"0x6ADE22482948987A"
+			}, false)
+		end,
+		[@x"0xE68680C0BB465D70"] = function()
+			return LUI.AggregateDataSource.new(_DataSources[@x"0x2DA4734042348C9B"], {
+				_DataSources[@x"0x08A94A07B5502CF8"][@x"0xD2966C4E63CCEAA9"][@x"0xC95CE2C50688677E"][@x"0x4AEF9358DA650B38"]
+			}, {
+				@x"0x08A94A07B5502CF8",
+				@x"0xD2966C4E63CCEAA9",
+				@x"0xC95CE2C50688677E",
+				@x"0xE68680C0BB465D70"
+			}, GameType[@x"0x507B3AB7C3B240B2"](_DataSources[@x"0x08A94A07B5502CF8"][@x"0xD2966C4E63CCEAA9"][@x"0xC95CE2C50688677E"][@x"0x4AEF9358DA650B38"]), false)
+		end,
+		[@x"0x0110DF4743770700"] = function()
+			return LUI.AggregateDataSource.new(_DataSources[@x"0x2DA4734042348C9B"], {
+				_DataSources[@x"0x08A94A07B5502CF8"][@x"0xD2966C4E63CCEAA9"][@x"0xC95CE2C50688677E"][@x"0xB7BFB9E9C5A3A02A"]
+			}, {
+				@x"0x08A94A07B5502CF8",
+				@x"0xD2966C4E63CCEAA9",
+				@x"0xC95CE2C50688677E",
+				@x"0x0110DF4743770700"
+			}, GameType[@x"0x0D1A3129A715AD54"](_DataSources[@x"0x08A94A07B5502CF8"][@x"0xD2966C4E63CCEAA9"][@x"0xC95CE2C50688677E"][@x"0xB7BFB9E9C5A3A02A"]), false)
+		end,
+		[@x"0x65A16DB22A444ED9"] = function()
+			return LUI.AggregateDataSource.new(_DataSources[@x"0x2DA4734042348C9B"], {
+				_DataSources[@x"0x08A94A07B5502CF8"][@x"0xD2966C4E63CCEAA9"][@x"0xC95CE2C50688677E"][@x"0x3F0D2B2C0DAFB0A5"]
+			}, {
+				@x"0x08A94A07B5502CF8",
+				@x"0xD2966C4E63CCEAA9",
+				@x"0xC95CE2C50688677E",
+				@x"0x65A16DB22A444ED9"
+			}, GameType[@x"0x309E4B10D7DE6FBA"](_DataSources[@x"0x08A94A07B5502CF8"][@x"0xD2966C4E63CCEAA9"][@x"0xC95CE2C50688677E"][@x"0x3F0D2B2C0DAFB0A5"]), false)
+		end,
+		[@x"0x52EE47F88ACEC3D5"] = function()
+			return LUI.DataSourceFromOmnvar.new(@o"0xE4BC000C9B83357C", 0)
+		end,
+		[@x"0x18E10DF87C13050B"] = function()
+			return LUI.DataSourceFromOmnvar.new(@o"0x6C58C115668A797A", 0)
+		end,
+		[@x"0xCCFE8507D7D6CA72"] = function()
+			return LUI.AggregateDataSource.new(_DataSources[@x"0xEFBB8966A371988E"], {
+				_DataSources[@x"0x08A94A07B5502CF8"][@x"0xD2966C4E63CCEAA9"][@x"0xC95CE2C50688677E"][@x"0x2136F7068543537D"]
+			}, {
+				@x"0x08A94A07B5502CF8",
+				@x"0xD2966C4E63CCEAA9",
+				@x"0xC95CE2C50688677E",
+				@x"0xCCFE8507D7D6CA72"
+			}, GameType[@x"0x4D37BF8AD87C98B6"](_DataSources[@x"0x08A94A07B5502CF8"][@x"0xD2966C4E63CCEAA9"][@x"0xC95CE2C50688677E"][@x"0x2136F7068543537D"]), false)
+		end,
+		[@x"0x8B745EA1ABB101DE"] = function()
+			return LUI.AggregateDataSource.new(_DataSources[@x"0xEFBB8966A371988E"], {
+				_DataSources[@x"0x08A94A07B5502CF8"][@x"0xD2966C4E63CCEAA9"][@x"0xC95CE2C50688677E"][@x"0x2136F7068543537D"]
+			}, {
+				@x"0x08A94A07B5502CF8",
+				@x"0xD2966C4E63CCEAA9",
+				@x"0xC95CE2C50688677E",
+				@x"0x8B745EA1ABB101DE"
+			}, GameType[@x"0x82FD6C0421CC9FCA"](_DataSources[@x"0x08A94A07B5502CF8"][@x"0xD2966C4E63CCEAA9"][@x"0xC95CE2C50688677E"][@x"0x2136F7068543537D"]), false)
+		end,
+		GetModel = function()
+			return function(arg_27_0, arg_27_1)
+				return LUI.DataSourceInGlobalModel.new({
+					@x"0x08A94A07B5502CF8",
+					@x"0xD2966C4E63CCEAA9",
+					@x"0xC95CE2C50688677E"
+				}):GetModel(arg_27_1)
+			end
+		end
+	})
+end
+
+DatasourceUtils[@x"0x7958D2D30FA3DF5A"](@a"0x435FEB778EE6AE5C", var_0_0, {
+	@x"0x08A94A07B5502CF8",
+	@x"0xD2966C4E63CCEAA9",
+	@x"0xC95CE2C50688677E"
+})
+
+return var_0_0

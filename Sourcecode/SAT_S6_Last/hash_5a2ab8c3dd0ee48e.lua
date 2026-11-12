@@ -1,0 +1,257 @@
+modulexhash(..., package.seeall)
+requireUnlessHotload(@a"0x6252D54CFB4D4E95", @x"0x782D16F9735636BA")
+
+function LTMInfoRestrictions(arg_1_0, arg_1_1)
+	local var_1_0 = LUI
+	local var_1_1 = MenuBuilder
+	local var_1_2 = var_1_0.UIElement.new()
+
+	var_1_2:SetAnchorsAndPosition(0, 1, 0, 1, 0, 1920, 0, 1080)
+
+	var_1_2.id = @x"0x58C37C4948409A9B"
+
+	local var_1_3 = arg_1_1 and arg_1_1.controllerIndex
+	local var_1_4 = var_1_0.ValidateControllerIndex(var_1_2, var_1_3)
+	local var_1_5
+	local var_1_6 = var_1_0.UIElement.new({
+		controller = var_1_4
+	})
+
+	var_1_2[@x"0x7214997F83F34938"] = var_1_6
+	var_1_6[@x"0x08B72E07B55C3AC0"] = @x"0x7214997F83F34938"
+
+	var_1_6:SetAnchorsAndPosition(1, 0, 0, 1, -560, -59, 465, 1001)
+	var_1_2:addElement(var_1_6)
+
+	var_1_6[@x"0xA1154AA3051DC3E0"] = var_1_0.UIImage.new()
+	var_1_6[@x"0xA1154AA3051DC3E0"][@x"0x08B72E07B55C3AC0"] = @x"0xA67D10B985B3CB63"
+
+	var_1_6[@x"0xA1154AA3051DC3E0"]:SetRGB(SWATCHES[@x"0x8A5A017044DD6119"][@x"0x635F3A3E30C35450"], 0)
+	var_1_6[@x"0xA1154AA3051DC3E0"]:setImage(RegisterMaterial(@a"0x583EE1F2E8064239"), 0)
+	var_1_6[@x"0xA1154AA3051DC3E0"]:SetAnchorsAndPosition(0, 1, 0, 1, 21, 51, 181, 211)
+
+	var_1_2[@x"0xA1154AA3051DC3E0"] = var_1_6[@x"0xA1154AA3051DC3E0"]
+
+	var_1_6:addElement(var_1_6[@x"0xA1154AA3051DC3E0"])
+
+	var_1_6[@x"0xE40A79E62B289639"] = var_1_0.UIText.new()
+	var_1_6[@x"0xE40A79E62B289639"][@x"0x08B72E07B55C3AC0"] = @x"0xD7441086874988C0"
+
+	var_1_6[@x"0xE40A79E62B289639"]:SetRGB(SWATCHES[@x"0x8A5A017044DD6119"][@x"0x635F3A3E30C35450"], 0)
+	var_1_6[@x"0xE40A79E62B289639"]:setText(Engine[@x"0xAED84C33EC5F01EA"](@a"0x1A0905BFDC641F78"), 0)
+	var_1_6[@x"0xE40A79E62B289639"]:SetFont(FONT_HANDLE.PrimaryBold)
+	var_1_6[@x"0xE40A79E62B289639"]:SetFontSize(20 * _PT)
+	var_1_6[@x"0xE40A79E62B289639"]:SetMinFontSize(20 * _PT)
+	var_1_6[@x"0xE40A79E62B289639"]:SetWordWrap(false)
+	var_1_6[@x"0xE40A79E62B289639"]:SetAlignment(0)
+	var_1_6[@x"0xE40A79E62B289639"]:SetOptOutRightToLeftAlignmentFlip(true)
+	var_1_6[@x"0xE40A79E62B289639"]:SetAnchorsAndPosition(0, 1, 0, 1, 56, 556, 181, 205)
+
+	var_1_2[@x"0xE40A79E62B289639"] = var_1_6[@x"0xE40A79E62B289639"]
+
+	var_1_6:addElement(var_1_6[@x"0xE40A79E62B289639"])
+
+	var_1_6[@x"0xF808EE3983595404"] = var_1_0.UIImage.new()
+	var_1_6[@x"0xF808EE3983595404"][@x"0x08B72E07B55C3AC0"] = @x"0x5A0CBA2EA7FD951D"
+
+	var_1_6[@x"0xF808EE3983595404"]:SetRGB(SWATCHES[@x"0x8A5A017044DD6119"][@x"0x080090516E719DBA"], 0)
+	var_1_6[@x"0xF808EE3983595404"]:setImage(RegisterMaterial(@a"0x33824F68893FF7CF"), 0)
+	var_1_6[@x"0xF808EE3983595404"]:SetAnchorsAndPosition(0, 1, 0, 1, 21, 51, 20, 50)
+
+	var_1_2[@x"0xF808EE3983595404"] = var_1_6[@x"0xF808EE3983595404"]
+
+	var_1_6:addElement(var_1_6[@x"0xF808EE3983595404"])
+
+	var_1_6[@x"0x849C1DD7472E2B85"] = var_1_0.UIText.new()
+	var_1_6[@x"0x849C1DD7472E2B85"][@x"0x08B72E07B55C3AC0"] = @x"0xCC3A2E62980C134A"
+
+	var_1_6[@x"0x849C1DD7472E2B85"]:SetRGB(SWATCHES[@x"0x8A5A017044DD6119"][@x"0x080090516E719DBA"], 0)
+	var_1_6[@x"0x849C1DD7472E2B85"]:setText(Engine[@x"0xAED84C33EC5F01EA"](@a"0x06E00C7C4BD5957E"), 0)
+	var_1_6[@x"0x849C1DD7472E2B85"]:SetFont(FONT_HANDLE.PrimaryBold)
+	var_1_6[@x"0x849C1DD7472E2B85"]:SetFontSize(20 * _PT)
+	var_1_6[@x"0x849C1DD7472E2B85"]:SetMinFontSize(20 * _PT)
+	var_1_6[@x"0x849C1DD7472E2B85"]:SetWordWrap(false)
+	var_1_6[@x"0x849C1DD7472E2B85"]:SetAlignment(0)
+	var_1_6[@x"0x849C1DD7472E2B85"]:SetOptOutRightToLeftAlignmentFlip(true)
+	var_1_6[@x"0x849C1DD7472E2B85"]:SetAnchorsAndPosition(0, 1, 0, 1, 56, 556, 20, 44)
+
+	var_1_2[@x"0x849C1DD7472E2B85"] = var_1_6[@x"0x849C1DD7472E2B85"]
+
+	var_1_6:addElement(var_1_6[@x"0x849C1DD7472E2B85"])
+
+	var_1_6[@x"0x8AD48CDEFB7EA099"] = var_1_1.BuildRegisteredType(@x"0x782D16F9735636BA", {
+		controllerIndex = var_1_4
+	})
+	var_1_6[@x"0x8AD48CDEFB7EA099"][@x"0x08B72E07B55C3AC0"] = @x"0xF07B2BAE7A0BF5D4"
+
+	var_1_6[@x"0x8AD48CDEFB7EA099"][@x"0xAB08095720360577"]:SetAlpha(0.7, 0)
+	var_1_6[@x"0x8AD48CDEFB7EA099"][@x"0xFA04F4EF1995407E"]:SetRGB(SWATCHES[@x"0xE4DF62CF810D16C2"][@x"0x009BA4D1BA52A40C"], 0)
+	var_1_6[@x"0x8AD48CDEFB7EA099"][@x"0xFA04F4EF1995407E"]:setText(Engine[@x"0xAED84C33EC5F01EA"](@a"0x13DE7DE0C6E455AF"), 0)
+	var_1_6[@x"0x8AD48CDEFB7EA099"][@x"0xFA04F4EF1995407E"]:setCaseStyle(var_1_0.CaseStyle.Uppercase)
+	var_1_6[@x"0x8AD48CDEFB7EA099"][@x"0xFA04F4EF1995407E"]:SetFont(FONT_HANDLE.PrimaryBold)
+	var_1_6[@x"0x8AD48CDEFB7EA099"][@x"0xFA04F4EF1995407E"]:SetTracking(1, 0)
+	var_1_6[@x"0x8AD48CDEFB7EA099"][@x"0xFA04F4EF1995407E"]:SetAlignment(1)
+	var_1_6[@x"0x8AD48CDEFB7EA099"][@x"0xFA04F4EF1995407E"]:SetVerticalAlignment(1)
+	var_1_6[@x"0x8AD48CDEFB7EA099"]:SetAnchorsAndPosition(0, 1, 0, 1, 20, 240, 428, 488)
+
+	var_1_2[@x"0x8AD48CDEFB7EA099"] = var_1_6[@x"0x8AD48CDEFB7EA099"]
+
+	var_1_6:addElement(var_1_6[@x"0x8AD48CDEFB7EA099"])
+
+	var_1_6[@x"0x8AD48BDEFB7E9EE6"] = var_1_1.BuildRegisteredType(@x"0x782D16F9735636BA", {
+		controllerIndex = var_1_4
+	})
+	var_1_6[@x"0x8AD48BDEFB7E9EE6"][@x"0x08B72E07B55C3AC0"] = @x"0xF07B2CAE7A0BF787"
+
+	var_1_6[@x"0x8AD48BDEFB7E9EE6"][@x"0xAB08095720360577"]:SetAlpha(0.7, 0)
+	var_1_6[@x"0x8AD48BDEFB7E9EE6"][@x"0xFA04F4EF1995407E"]:SetRGB(SWATCHES[@x"0xE4DF62CF810D16C2"][@x"0x009BA4D1BA52A40C"], 0)
+	var_1_6[@x"0x8AD48BDEFB7E9EE6"][@x"0xFA04F4EF1995407E"]:setText(Engine[@x"0xAED84C33EC5F01EA"](@a"0x3C2874F1C89C4AFF"), 0)
+	var_1_6[@x"0x8AD48BDEFB7E9EE6"][@x"0xFA04F4EF1995407E"]:setCaseStyle(var_1_0.CaseStyle.Uppercase)
+	var_1_6[@x"0x8AD48BDEFB7E9EE6"][@x"0xFA04F4EF1995407E"]:SetFont(FONT_HANDLE.PrimaryBold)
+	var_1_6[@x"0x8AD48BDEFB7E9EE6"][@x"0xFA04F4EF1995407E"]:SetTracking(1, 0)
+	var_1_6[@x"0x8AD48BDEFB7E9EE6"][@x"0xFA04F4EF1995407E"]:SetAlignment(1)
+	var_1_6[@x"0x8AD48BDEFB7E9EE6"][@x"0xFA04F4EF1995407E"]:SetVerticalAlignment(1)
+	var_1_6[@x"0x8AD48BDEFB7E9EE6"]:SetAnchorsAndPosition(0, 1, 0, 1, 261, 481, 358, 418)
+
+	var_1_2[@x"0x8AD48BDEFB7E9EE6"] = var_1_6[@x"0x8AD48BDEFB7E9EE6"]
+
+	var_1_6:addElement(var_1_6[@x"0x8AD48BDEFB7E9EE6"])
+
+	var_1_6[@x"0x8AD496DEFB7EB197"] = var_1_1.BuildRegisteredType(@x"0x782D16F9735636BA", {
+		controllerIndex = var_1_4
+	})
+	var_1_6[@x"0x8AD496DEFB7EB197"][@x"0x08B72E07B55C3AC0"] = @x"0xF07B21AE7A0BE4D6"
+
+	var_1_6[@x"0x8AD496DEFB7EB197"][@x"0xAB08095720360577"]:SetAlpha(0.7, 0)
+	var_1_6[@x"0x8AD496DEFB7EB197"][@x"0xFA04F4EF1995407E"]:SetRGB(SWATCHES[@x"0xE4DF62CF810D16C2"][@x"0x009BA4D1BA52A40C"], 0)
+	var_1_6[@x"0x8AD496DEFB7EB197"][@x"0xFA04F4EF1995407E"]:setText(Engine[@x"0xAED84C33EC5F01EA"](@a"0x7C934DC289753FC4"), 0)
+	var_1_6[@x"0x8AD496DEFB7EB197"][@x"0xFA04F4EF1995407E"]:setCaseStyle(var_1_0.CaseStyle.Uppercase)
+	var_1_6[@x"0x8AD496DEFB7EB197"][@x"0xFA04F4EF1995407E"]:SetFont(FONT_HANDLE.PrimaryBold)
+	var_1_6[@x"0x8AD496DEFB7EB197"][@x"0xFA04F4EF1995407E"]:SetTracking(1, 0)
+	var_1_6[@x"0x8AD496DEFB7EB197"][@x"0xFA04F4EF1995407E"]:SetAlignment(1)
+	var_1_6[@x"0x8AD496DEFB7EB197"][@x"0xFA04F4EF1995407E"]:SetVerticalAlignment(1)
+	var_1_6[@x"0x8AD496DEFB7EB197"]:SetAnchorsAndPosition(0, 1, 0, 1, 20, 240, 358, 418)
+
+	var_1_2[@x"0x8AD496DEFB7EB197"] = var_1_6[@x"0x8AD496DEFB7EB197"]
+
+	var_1_6:addElement(var_1_6[@x"0x8AD496DEFB7EB197"])
+
+	var_1_6[@x"0x8AD495DEFB7EAFE4"] = var_1_1.BuildRegisteredType(@x"0x782D16F9735636BA", {
+		controllerIndex = var_1_4
+	})
+	var_1_6[@x"0x8AD495DEFB7EAFE4"][@x"0x08B72E07B55C3AC0"] = @x"0xF07B22AE7A0BE689"
+
+	var_1_6[@x"0x8AD495DEFB7EAFE4"][@x"0xAB08095720360577"]:SetAlpha(0.7, 0)
+	var_1_6[@x"0x8AD495DEFB7EAFE4"][@x"0xFA04F4EF1995407E"]:SetRGB(SWATCHES[@x"0xE4DF62CF810D16C2"][@x"0x009BA4D1BA52A40C"], 0)
+	var_1_6[@x"0x8AD495DEFB7EAFE4"][@x"0xFA04F4EF1995407E"]:setText(Engine[@x"0xAED84C33EC5F01EA"](@a"0x05697A9175B26F79"), 0)
+	var_1_6[@x"0x8AD495DEFB7EAFE4"][@x"0xFA04F4EF1995407E"]:setCaseStyle(var_1_0.CaseStyle.Uppercase)
+	var_1_6[@x"0x8AD495DEFB7EAFE4"][@x"0xFA04F4EF1995407E"]:SetFont(FONT_HANDLE.PrimaryBold)
+	var_1_6[@x"0x8AD495DEFB7EAFE4"][@x"0xFA04F4EF1995407E"]:SetTracking(1, 0)
+	var_1_6[@x"0x8AD495DEFB7EAFE4"][@x"0xFA04F4EF1995407E"]:SetAlignment(1)
+	var_1_6[@x"0x8AD495DEFB7EAFE4"][@x"0xFA04F4EF1995407E"]:SetVerticalAlignment(1)
+	var_1_6[@x"0x8AD495DEFB7EAFE4"]:SetAnchorsAndPosition(0, 1, 0, 1, 261, 481, 288, 348)
+
+	var_1_2[@x"0x8AD495DEFB7EAFE4"] = var_1_6[@x"0x8AD495DEFB7EAFE4"]
+
+	var_1_6:addElement(var_1_6[@x"0x8AD495DEFB7EAFE4"])
+
+	var_1_6[@x"0x8AD498DEFB7EB4FD"] = var_1_1.BuildRegisteredType(@x"0x782D16F9735636BA", {
+		controllerIndex = var_1_4
+	})
+	var_1_6[@x"0x8AD498DEFB7EB4FD"][@x"0x08B72E07B55C3AC0"] = @x"0xF07B1FAE7A0BE170"
+
+	var_1_6[@x"0x8AD498DEFB7EB4FD"][@x"0xAB08095720360577"]:SetAlpha(0.7, 0)
+	var_1_6[@x"0x8AD498DEFB7EB4FD"][@x"0xFA04F4EF1995407E"]:SetRGB(SWATCHES[@x"0xE4DF62CF810D16C2"][@x"0x009BA4D1BA52A40C"], 0)
+	var_1_6[@x"0x8AD498DEFB7EB4FD"][@x"0xFA04F4EF1995407E"]:setText(Engine[@x"0xAED84C33EC5F01EA"](@a"0x022080A73DE2969E"), 0)
+	var_1_6[@x"0x8AD498DEFB7EB4FD"][@x"0xFA04F4EF1995407E"]:setCaseStyle(var_1_0.CaseStyle.Uppercase)
+	var_1_6[@x"0x8AD498DEFB7EB4FD"][@x"0xFA04F4EF1995407E"]:SetFont(FONT_HANDLE.PrimaryBold)
+	var_1_6[@x"0x8AD498DEFB7EB4FD"][@x"0xFA04F4EF1995407E"]:SetTracking(1, 0)
+	var_1_6[@x"0x8AD498DEFB7EB4FD"][@x"0xFA04F4EF1995407E"]:SetAlignment(1)
+	var_1_6[@x"0x8AD498DEFB7EB4FD"][@x"0xFA04F4EF1995407E"]:SetVerticalAlignment(1)
+	var_1_6[@x"0x8AD498DEFB7EB4FD"]:SetAnchorsAndPosition(0, 1, 0, 1, 20, 240, 288, 348)
+
+	var_1_2[@x"0x8AD498DEFB7EB4FD"] = var_1_6[@x"0x8AD498DEFB7EB4FD"]
+
+	var_1_6:addElement(var_1_6[@x"0x8AD498DEFB7EB4FD"])
+
+	var_1_6[@x"0x8AD497DEFB7EB34A"] = var_1_1.BuildRegisteredType(@x"0x782D16F9735636BA", {
+		controllerIndex = var_1_4
+	})
+	var_1_6[@x"0x8AD497DEFB7EB34A"][@x"0x08B72E07B55C3AC0"] = @x"0xF07B20AE7A0BE323"
+
+	var_1_6[@x"0x8AD497DEFB7EB34A"][@x"0xAB08095720360577"]:SetAlpha(0.7, 0)
+	var_1_6[@x"0x8AD497DEFB7EB34A"][@x"0xFA04F4EF1995407E"]:SetRGB(SWATCHES[@x"0xE4DF62CF810D16C2"][@x"0x009BA4D1BA52A40C"], 0)
+	var_1_6[@x"0x8AD497DEFB7EB34A"][@x"0xFA04F4EF1995407E"]:setText(Engine[@x"0xAED84C33EC5F01EA"](@a"0x1D054C32F9867919"), 0)
+	var_1_6[@x"0x8AD497DEFB7EB34A"][@x"0xFA04F4EF1995407E"]:setCaseStyle(var_1_0.CaseStyle.Uppercase)
+	var_1_6[@x"0x8AD497DEFB7EB34A"][@x"0xFA04F4EF1995407E"]:SetFont(FONT_HANDLE.PrimaryBold)
+	var_1_6[@x"0x8AD497DEFB7EB34A"][@x"0xFA04F4EF1995407E"]:SetTracking(1, 0)
+	var_1_6[@x"0x8AD497DEFB7EB34A"][@x"0xFA04F4EF1995407E"]:SetAlignment(1)
+	var_1_6[@x"0x8AD497DEFB7EB34A"][@x"0xFA04F4EF1995407E"]:SetVerticalAlignment(1)
+	var_1_6[@x"0x8AD497DEFB7EB34A"]:SetAnchorsAndPosition(0, 1, 0, 1, 261, 481, 218, 278)
+
+	var_1_2[@x"0x8AD497DEFB7EB34A"] = var_1_6[@x"0x8AD497DEFB7EB34A"]
+
+	var_1_6:addElement(var_1_6[@x"0x8AD497DEFB7EB34A"])
+
+	var_1_6[@x"0x8AD492DEFB7EAACB"] = var_1_1.BuildRegisteredType(@x"0x782D16F9735636BA", {
+		controllerIndex = var_1_4
+	})
+	var_1_6[@x"0x8AD492DEFB7EAACB"][@x"0x08B72E07B55C3AC0"] = @x"0xF07B25AE7A0BEBA2"
+
+	var_1_6[@x"0x8AD492DEFB7EAACB"][@x"0xAB08095720360577"]:SetAlpha(0.7, 0)
+	var_1_6[@x"0x8AD492DEFB7EAACB"][@x"0xFA04F4EF1995407E"]:SetRGB(SWATCHES[@x"0xE4DF62CF810D16C2"][@x"0x009BA4D1BA52A40C"], 0)
+	var_1_6[@x"0x8AD492DEFB7EAACB"][@x"0xFA04F4EF1995407E"]:setText(Engine[@x"0xAED84C33EC5F01EA"](@a"0x03EEBD595E0D2E4E"), 0)
+	var_1_6[@x"0x8AD492DEFB7EAACB"][@x"0xFA04F4EF1995407E"]:setCaseStyle(var_1_0.CaseStyle.Uppercase)
+	var_1_6[@x"0x8AD492DEFB7EAACB"][@x"0xFA04F4EF1995407E"]:SetFont(FONT_HANDLE.PrimaryBold)
+	var_1_6[@x"0x8AD492DEFB7EAACB"][@x"0xFA04F4EF1995407E"]:SetTracking(1, 0)
+	var_1_6[@x"0x8AD492DEFB7EAACB"][@x"0xFA04F4EF1995407E"]:SetAlignment(1)
+	var_1_6[@x"0x8AD492DEFB7EAACB"][@x"0xFA04F4EF1995407E"]:SetVerticalAlignment(1)
+	var_1_6[@x"0x8AD492DEFB7EAACB"]:SetAnchorsAndPosition(0, 1, 0, 1, 20, 240, 218, 278)
+
+	var_1_2[@x"0x8AD492DEFB7EAACB"] = var_1_6[@x"0x8AD492DEFB7EAACB"]
+
+	var_1_6:addElement(var_1_6[@x"0x8AD492DEFB7EAACB"])
+
+	var_1_6[@x"0x8AD491DEFB7EA918"] = var_1_1.BuildRegisteredType(@x"0x782D16F9735636BA", {
+		controllerIndex = var_1_4
+	})
+	var_1_6[@x"0x8AD491DEFB7EA918"][@x"0x08B72E07B55C3AC0"] = @x"0xF07B26AE7A0BED55"
+
+	var_1_6[@x"0x8AD491DEFB7EA918"][@x"0xAB08095720360577"]:SetAlpha(0.7, 0)
+	var_1_6[@x"0x8AD491DEFB7EA918"][@x"0xFA04F4EF1995407E"]:SetRGB(SWATCHES[@x"0xE4DF62CF810D16C2"][@x"0x009BA4D1BA52A40C"], 0)
+	var_1_6[@x"0x8AD491DEFB7EA918"][@x"0xFA04F4EF1995407E"]:setText(Engine[@x"0xAED84C33EC5F01EA"](@a"0x4CD167FCE7D69F16"), 0)
+	var_1_6[@x"0x8AD491DEFB7EA918"][@x"0xFA04F4EF1995407E"]:setCaseStyle(var_1_0.CaseStyle.Uppercase)
+	var_1_6[@x"0x8AD491DEFB7EA918"][@x"0xFA04F4EF1995407E"]:SetFont(FONT_HANDLE.PrimaryBold)
+	var_1_6[@x"0x8AD491DEFB7EA918"][@x"0xFA04F4EF1995407E"]:SetTracking(1, 0)
+	var_1_6[@x"0x8AD491DEFB7EA918"][@x"0xFA04F4EF1995407E"]:SetAlignment(1)
+	var_1_6[@x"0x8AD491DEFB7EA918"][@x"0xFA04F4EF1995407E"]:SetVerticalAlignment(1)
+	var_1_6[@x"0x8AD491DEFB7EA918"]:SetAnchorsAndPosition(0, 1, 0, 1, 261, 481, 57, 117)
+
+	var_1_2[@x"0x8AD491DEFB7EA918"] = var_1_6[@x"0x8AD491DEFB7EA918"]
+
+	var_1_6:addElement(var_1_6[@x"0x8AD491DEFB7EA918"])
+
+	var_1_6[@x"0x8AD494DEFB7EAE31"] = var_1_1.BuildRegisteredType(@x"0x782D16F9735636BA", {
+		controllerIndex = var_1_4
+	})
+	var_1_6[@x"0x8AD494DEFB7EAE31"][@x"0x08B72E07B55C3AC0"] = @x"0xF07B23AE7A0BE83C"
+
+	var_1_6[@x"0x8AD494DEFB7EAE31"][@x"0xAB08095720360577"]:SetAlpha(0.7, 0)
+	var_1_6[@x"0x8AD494DEFB7EAE31"][@x"0xFA04F4EF1995407E"]:SetRGB(SWATCHES[@x"0xE4DF62CF810D16C2"][@x"0x009BA4D1BA52A40C"], 0)
+	var_1_6[@x"0x8AD494DEFB7EAE31"][@x"0xFA04F4EF1995407E"]:setText(Engine[@x"0xAED84C33EC5F01EA"](@a"0x41B69EA40D43B652"), 0)
+	var_1_6[@x"0x8AD494DEFB7EAE31"][@x"0xFA04F4EF1995407E"]:setCaseStyle(var_1_0.CaseStyle.Uppercase)
+	var_1_6[@x"0x8AD494DEFB7EAE31"][@x"0xFA04F4EF1995407E"]:SetFont(FONT_HANDLE.PrimaryBold)
+	var_1_6[@x"0x8AD494DEFB7EAE31"][@x"0xFA04F4EF1995407E"]:SetTracking(1, 0)
+	var_1_6[@x"0x8AD494DEFB7EAE31"][@x"0xFA04F4EF1995407E"]:SetAlignment(1)
+	var_1_6[@x"0x8AD494DEFB7EAE31"][@x"0xFA04F4EF1995407E"]:SetVerticalAlignment(1)
+	var_1_6[@x"0x8AD494DEFB7EAE31"]:SetAnchorsAndPosition(0, 1, 0, 1, 20, 240, 57, 117)
+
+	var_1_2[@x"0x8AD494DEFB7EAE31"] = var_1_6[@x"0x8AD494DEFB7EAE31"]
+
+	var_1_6:addElement(var_1_6[@x"0x8AD494DEFB7EAE31"])
+
+	return var_1_2
+end
+
+MenuBuilder.registerType(@x"0x58C37C4948409A9B", LTMInfoRestrictions)
+LockTable(_M)

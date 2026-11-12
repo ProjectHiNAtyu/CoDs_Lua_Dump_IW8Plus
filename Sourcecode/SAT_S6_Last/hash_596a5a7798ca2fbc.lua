@@ -1,0 +1,61 @@
+local function var_0_0()
+	return Lazy.Table.new({
+		[@x"0xDBFF4CC56C2092F0"] = function()
+			return LUI.AggregateDataSource.new(_DataSources[@x"0x2DA4734042348C9B"], {
+				_DataSources[@x"0x023986B8399C4F32"][@x"0xC7091FB2A7344C70"][@x"0x08AD5007B5542001"][@x"0xF242396C99FD484A"]
+			}, {
+				@x"0x023986B8399C4F32",
+				@x"0xC7091FB2A7344C70",
+				@x"0x08AD5007B5542001",
+				@x"0x09B74C5790B1C88C",
+				@x"0xDBDA67F8840170BA",
+				@x"0xDBFF4CC56C2092F0"
+			}, SOCIAL[@x"0xD5A646B44EFBDE1C"](_DataSources[@x"0x023986B8399C4F32"][@x"0xC7091FB2A7344C70"][@x"0x08AD5007B5542001"][@x"0xF242396C99FD484A"], false), @a"0x0000000000000000")
+		end,
+		[@x"0x40A69CD95F3009AC"] = function()
+			return LUI.AggregateDataSource.new(_DataSources[@x"0x2DA4734042348C9B"], {
+				_DataSources[@x"0x023986B8399C4F32"][@x"0xC7091FB2A7344C70"][@x"0x08AD5007B5542001"][@x"0xF242396C99FD484A"]
+			}, {
+				@x"0x023986B8399C4F32",
+				@x"0xC7091FB2A7344C70",
+				@x"0x08AD5007B5542001",
+				@x"0x09B74C5790B1C88C",
+				@x"0xDBDA67F8840170BA",
+				@x"0x40A69CD95F3009AC"
+			}, SOCIAL[@x"0xD5A646B44EFBDE1C"](_DataSources[@x"0x023986B8399C4F32"][@x"0xC7091FB2A7344C70"][@x"0x08AD5007B5542001"][@x"0xF242396C99FD484A"], true), @a"0x0000000000000000")
+		end,
+		[@x"0xC4BCADBA8E631B86"] = function()
+			return LUI.AggregateDataSource.new(_DataSources[@x"0x2DA4734042348C9B"], {
+				_DataSources[@x"0x023986B8399C4F32"][@x"0xC7091FB2A7344C70"][@x"0x08AD5007B5542001"][@x"0xF242396C99FD484A"]
+			}, {
+				@x"0x023986B8399C4F32",
+				@x"0xC7091FB2A7344C70",
+				@x"0x08AD5007B5542001",
+				@x"0x09B74C5790B1C88C",
+				@x"0xDBDA67F8840170BA",
+				@x"0xC4BCADBA8E631B86"
+			}, SOCIAL[@x"0x3C4527EFD003E1EA"](_DataSources[@x"0x023986B8399C4F32"][@x"0xC7091FB2A7344C70"][@x"0x08AD5007B5542001"][@x"0xF242396C99FD484A"]), "")
+		end,
+		GetModel = function()
+			return function(arg_6_0, arg_6_1)
+				return LUI.DataSourceInGlobalModel.new({
+					@x"0x023986B8399C4F32",
+					@x"0xC7091FB2A7344C70",
+					@x"0x08AD5007B5542001",
+					@x"0x09B74C5790B1C88C",
+					@x"0xDBDA67F8840170BA"
+				}):GetModel(arg_6_1)
+			end
+		end
+	})
+end
+
+DatasourceUtils[@x"0x7958D2D30FA3DF5A"](@a"0x596A5A7798CA2FBC", var_0_0, {
+	@x"0x023986B8399C4F32",
+	@x"0xC7091FB2A7344C70",
+	@x"0x08AD5007B5542001",
+	@x"0x09B74C5790B1C88C",
+	@x"0xDBDA67F8840170BA"
+})
+
+return var_0_0

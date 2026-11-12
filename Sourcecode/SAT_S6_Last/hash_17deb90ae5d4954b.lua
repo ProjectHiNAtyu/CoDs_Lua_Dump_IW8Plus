@@ -1,0 +1,59 @@
+local function var_0_0()
+	return Lazy.Table.new({
+		[@x"0x66655DCA2C3E8A12"] = function()
+			return LUI.DataSourceInControllerModel.new({
+				@x"0x65BD4931568B0AF6",
+				@x"0x294FA1B3F0F5F070",
+				@x"0x41CBD901B87FABB6",
+				@x"0xB1CA4169E0EFCB93",
+				@x"0x962AAF6B1B0A7B39",
+				@x"0x66655DCA2C3E8A12"
+			}, WEAPON[@x"0xA741646B228139CA"](WEAPON.WeaponSlotEnum[@x"0xBF31137FF783E939"]))
+		end,
+		[@x"0x2D21D7CD66BD5A5D"] = function()
+			return LUI.AggregateDataSource.new(_DataSources[@x"0x2DA4734042348C9B"], {
+				_DataSources[@x"0x65BD4931568B0AF6"][@x"0x294FA1B3F0F5F070"][@x"0x41CBD901B87FABB6"][@x"0xB1CA4169E0EFCB93"][@x"0x962AAF6B1B0A7B39"][@x"0xA0B610205F2C6E01"][@x"0x5B83C7B46535017F"][@x"0x0E9CFD3C72D3B6AA"]
+			}, {
+				@x"0x65BD4931568B0AF6",
+				@x"0x294FA1B3F0F5F070",
+				@x"0x41CBD901B87FABB6",
+				@x"0xB1CA4169E0EFCB93",
+				@x"0x962AAF6B1B0A7B39",
+				@x"0x2D21D7CD66BD5A5D"
+			}, WEAPON[@x"0xAF549C9C98CCD233"](_DataSources[@x"0x65BD4931568B0AF6"][@x"0x294FA1B3F0F5F070"][@x"0x41CBD901B87FABB6"][@x"0xB1CA4169E0EFCB93"][@x"0x962AAF6B1B0A7B39"][@x"0xA0B610205F2C6E01"][@x"0x5B83C7B46535017F"][@x"0x0E9CFD3C72D3B6AA"]), "")
+		end,
+		[@x"0xC5E28B403CD59C8A"] = require(@a"0x5FACE47CD00E951D"),
+		[@x"0xA0B610205F2C6E01"] = require(@a"0x3368DE72057DDE8E"),
+		[@x"0x3E86FC71FA8D4C9E"] = function()
+			return LUI.DataSourceInControllerModel.new({
+				@x"0x65BD4931568B0AF6",
+				@x"0x294FA1B3F0F5F070",
+				@x"0x41CBD901B87FABB6",
+				@x"0xB1CA4169E0EFCB93",
+				@x"0x962AAF6B1B0A7B39",
+				@x"0x3E86FC71FA8D4C9E"
+			}, WEAPON.WeaponSlotEnum[@x"0xBF31137FF783E939"])
+		end,
+		GetModel = function()
+			return function(arg_6_0, arg_6_1)
+				return LUI.DataSourceInGlobalModel.new({
+					@x"0x65BD4931568B0AF6",
+					@x"0x294FA1B3F0F5F070",
+					@x"0x41CBD901B87FABB6",
+					@x"0xB1CA4169E0EFCB93",
+					@x"0x962AAF6B1B0A7B39"
+				}):GetModel(arg_6_1)
+			end
+		end
+	})
+end
+
+DatasourceUtils[@x"0x7958D2D30FA3DF5A"](@a"0x17DEB90AE5D4954B", var_0_0, {
+	@x"0x65BD4931568B0AF6",
+	@x"0x294FA1B3F0F5F070",
+	@x"0x41CBD901B87FABB6",
+	@x"0xB1CA4169E0EFCB93",
+	@x"0x962AAF6B1B0A7B39"
+})
+
+return var_0_0

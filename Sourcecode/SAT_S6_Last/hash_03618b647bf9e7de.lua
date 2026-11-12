@@ -1,0 +1,35 @@
+OUTOFBOUNDS = OUTOFBOUNDS or {}
+OUTOFBOUNDS[@x"0x68112422E27230C0"] = {
+	[@x"0x1C241CB11279389C"] = 5,
+	[@x"0x61053F0E3EBBD272"] = 1,
+	[@x"0xCAA5BC2C76C2DB7E"] = 6,
+	[@x"0x7B7F816936B628CD"] = 4,
+	[@x"0x0389393838B40646"] = 3,
+	[@x"0x1A249B1921E2BDEA"] = 0,
+	[@x"0xF9B95AE96A699AFD"] = 2
+}
+OUTOFBOUNDS[@x"0x7457366B22C1E007"] = function(arg_1_0)
+	return function(arg_2_0)
+		local var_2_0 = @a"0x02AD9AD8679FA6AB"
+
+		if CONDITIONS[@x"0xB74423E76DECE3E4"]() then
+			var_2_0 = @a"0x5318131FE401DCBE"
+		else
+			local var_2_1 = arg_1_0:GetValue(arg_2_0)
+
+			if var_2_1 == OUTOFBOUNDS[@x"0x68112422E27230C0"][@x"0x61053F0E3EBBD272"] then
+				var_2_0 = @a"0x02AD9AD8679FA6AB"
+			elseif var_2_1 == OUTOFBOUNDS[@x"0x68112422E27230C0"][@x"0xF9B95AE96A699AFD"] then
+				var_2_0 = @a"0x50D43F0F2D34F514"
+			elseif var_2_1 == OUTOFBOUNDS[@x"0x68112422E27230C0"][@x"0x0389393838B40646"] then
+				var_2_0 = @a"0x5FF11EF3EB6A7EB3"
+			elseif var_2_1 == OUTOFBOUNDS[@x"0x68112422E27230C0"][@x"0x7B7F816936B628CD"] then
+				var_2_0 = @a"0x046220BC441EFFB0"
+			elseif var_2_1 == OUTOFBOUNDS[@x"0x68112422E27230C0"][@x"0x1C241CB11279389C"] then
+				var_2_0 = @a"0x5318131FE401DCBE"
+			end
+		end
+
+		return Engine[@x"0xAED84C33EC5F01EA"](var_2_0)
+	end
+end

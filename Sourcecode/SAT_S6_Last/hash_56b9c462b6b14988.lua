@@ -1,0 +1,52 @@
+local function var_0_0()
+	return Lazy.Table.new({
+		[@x"0xA3B3C9C0CE01454A"] = function()
+			return LUI.AggregateDataSource.new(_DataSources[@x"0x2DA4734042348C9B"], {
+				_DataSources[@x"0x08CB4C07B56D16C4"][@x"0x95EE2F82995715A1"][@x"0x331408192FB5B5C6"][@x"0x955957C882B38CD4"][@x"0x195BF36BA03A4A2E"][@x"0x855B556730A34A05"]
+			}, {
+				@x"0x08CB4C07B56D16C4",
+				@x"0x95EE2F82995715A1",
+				@x"0x331408192FB5B5C6",
+				@x"0x955957C882B38CD4",
+				@x"0x195BF36BA03A4A2E",
+				@x"0xA3B3C9C0CE01454A"
+			}, FILTER[@x"0x5918E6A7BC13F57E"](_DataSources[@x"0x08CB4C07B56D16C4"][@x"0x95EE2F82995715A1"][@x"0x331408192FB5B5C6"][@x"0x955957C882B38CD4"][@x"0x195BF36BA03A4A2E"][@x"0x855B556730A34A05"], 3, 2), 0)
+		end,
+		[@x"0x855B556730A34A05"] = function()
+			return LUI.DataSourceFromOmnvar.new(@o"0x240D6CB5DF9AB227", 0)
+		end,
+		[@x"0xEE63AAAD45B1B116"] = function()
+			return LUI.AggregateDataSource.new(_DataSources[@x"0x2DA4734042348C9B"], {
+				_DataSources[@x"0x08CB4C07B56D16C4"][@x"0x95EE2F82995715A1"][@x"0x331408192FB5B5C6"][@x"0x955957C882B38CD4"][@x"0x195BF36BA03A4A2E"][@x"0x855B556730A34A05"]
+			}, {
+				@x"0x08CB4C07B56D16C4",
+				@x"0x95EE2F82995715A1",
+				@x"0x331408192FB5B5C6",
+				@x"0x955957C882B38CD4",
+				@x"0x195BF36BA03A4A2E",
+				@x"0xEE63AAAD45B1B116"
+			}, FILTER[@x"0x5918E6A7BC13F57E"](_DataSources[@x"0x08CB4C07B56D16C4"][@x"0x95EE2F82995715A1"][@x"0x331408192FB5B5C6"][@x"0x955957C882B38CD4"][@x"0x195BF36BA03A4A2E"][@x"0x855B556730A34A05"], 2), 0)
+		end,
+		GetModel = function()
+			return function(arg_6_0, arg_6_1)
+				return LUI.DataSourceInGlobalModel.new({
+					@x"0x08CB4C07B56D16C4",
+					@x"0x95EE2F82995715A1",
+					@x"0x331408192FB5B5C6",
+					@x"0x955957C882B38CD4",
+					@x"0x195BF36BA03A4A2E"
+				}):GetModel(arg_6_1)
+			end
+		end
+	})
+end
+
+DatasourceUtils[@x"0x7958D2D30FA3DF5A"](@a"0x56B9C462B6B14988", var_0_0, {
+	@x"0x08CB4C07B56D16C4",
+	@x"0x95EE2F82995715A1",
+	@x"0x331408192FB5B5C6",
+	@x"0x955957C882B38CD4",
+	@x"0x195BF36BA03A4A2E"
+})
+
+return var_0_0

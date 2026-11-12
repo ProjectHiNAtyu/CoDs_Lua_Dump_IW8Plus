@@ -1,0 +1,54 @@
+local function var_0_0()
+	return Lazy.Table.new({
+		[@x"0x78D80009B27EC852"] = function()
+			return LUI.AggregateDataSource.new(_DataSources[@x"0x2DA4734042348C9B"], {
+				_DataSources[@x"0x95EE2F82995715A1"][@x"0xA272ACD0CD147683"][@x"0x64388CFDDF27FBBF"][@x"0xA87F741950CBA496"][@x"0xFA91EF49CD4DEBA8"][@x"0x370AE079D1A4F857"],
+				_DataSources[@x"0x95EE2F82995715A1"][@x"0xA272ACD0CD147683"][@x"0x64388CFDDF27FBBF"][@x"0xA87F741950CBA496"][@x"0xFA91EF49CD4DEBA8"][@x"0x370ADF79D1A4F6A4"],
+				_DataSources[@x"0x95EE2F82995715A1"][@x"0xA272ACD0CD147683"][@x"0x64388CFDDF27FBBF"][@x"0xA87F741950CBA496"][@x"0xFA91EF49CD4DEBA8"][@x"0x370AE279D1A4FBBD"]
+			}, {
+				@x"0x95EE2F82995715A1",
+				@x"0xA272ACD0CD147683",
+				@x"0x64388CFDDF27FBBF",
+				@x"0xA87F741950CBA496",
+				@x"0xFA91EF49CD4DEBA8",
+				@x"0x78D80009B27EC852"
+			}, STREAK[@x"0x26B97B3AFBFA9D1B"](_DataSources[@x"0x95EE2F82995715A1"][@x"0xA272ACD0CD147683"][@x"0x64388CFDDF27FBBF"][@x"0xA87F741950CBA496"][@x"0xFA91EF49CD4DEBA8"][@x"0x370AE079D1A4F857"], _DataSources[@x"0x95EE2F82995715A1"][@x"0xA272ACD0CD147683"][@x"0x64388CFDDF27FBBF"][@x"0xA87F741950CBA496"][@x"0xFA91EF49CD4DEBA8"][@x"0x370ADF79D1A4F6A4"], _DataSources[@x"0x95EE2F82995715A1"][@x"0xA272ACD0CD147683"][@x"0x64388CFDDF27FBBF"][@x"0xA87F741950CBA496"][@x"0xFA91EF49CD4DEBA8"][@x"0x370AE279D1A4FBBD"]), "")
+		end,
+		[@x"0x370AE079D1A4F857"] = function()
+			return LUI.DataSourceFromOmnvar.new(@o"0xECA488A342049F26", 0)
+		end,
+		[@x"0x370ADF79D1A4F6A4"] = function()
+			return LUI.DataSourceFromOmnvar.new(@o"0xECA489A34204A1E7", 0)
+		end,
+		[@x"0x370AE279D1A4FBBD"] = function()
+			return LUI.DataSourceFromOmnvar.new(@o"0xECA486A3420499A4", 0)
+		end,
+		GetModel = function()
+			return function(arg_7_0, arg_7_1)
+				return LUI.DataSourceInGlobalModel.new({
+					@x"0x95EE2F82995715A1",
+					@x"0xA272ACD0CD147683",
+					@x"0x64388CFDDF27FBBF",
+					@x"0xA87F741950CBA496",
+					@x"0xFA91EF49CD4DEBA8"
+				}):GetModel(arg_7_1)
+			end
+		end
+	})
+end
+
+local function var_0_1()
+	return Lazy.Table.new({
+		[@x"0xFA91EF49CD4DEBA8"] = var_0_0
+	})
+end
+
+DatasourceUtils[@x"0x7958D2D30FA3DF5A"](@a"0x3BA62C7295BEC568", var_0_1, {
+	@x"0x95EE2F82995715A1",
+	@x"0xA272ACD0CD147683",
+	@x"0x64388CFDDF27FBBF",
+	@x"0xA87F741950CBA496",
+	@x"0xFA91EF49CD4DEBA8"
+})
+
+return var_0_1

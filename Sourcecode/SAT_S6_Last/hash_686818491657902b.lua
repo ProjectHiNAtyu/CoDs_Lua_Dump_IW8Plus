@@ -1,0 +1,51 @@
+local function var_0_0()
+	return Lazy.Table.new({
+		[@x"0x949BE89F42E7547B"] = function()
+			return LUI.AggregateDataSource.new(_DataSources[@x"0x2DA4734042348C9B"], {
+				_DataSources[@x"0xF71428806887F67D"][@x"0x1CCAE3B6EF72F533"][@x"0xD10724DA4FF00345"],
+				_DataSources[@x"0xE2E09A4FA44A0269"][@x"0xF80FECF795EF9E21"][@x"0x79D594675E391090"][@x"0xB1E5E28E4479A274"],
+				_DataSources[@x"0xE2E09A4FA44A0269"][@x"0xF80FECF795EF9E21"][@x"0x79D594675E391090"][@x"0xCC69E02F5722F92D"],
+				_DataSources[@x"0xE2E09A4FA44A0269"][@x"0xF80FECF795EF9E21"][@x"0x79D594675E391090"][@x"0x26C8B98C3AE48EC8"]
+			}, {
+				@x"0xF71428806887F67D",
+				@x"0xBDA7C5EB6DCB74D2",
+				@x"0xD43BC52CD874BC01",
+				@x"0x949BE89F42E7547B"
+			}, PRIVATE_MATCH[@x"0x6AF8FE84E31A1F74"](_DataSources[@x"0xF71428806887F67D"][@x"0x1CCAE3B6EF72F533"][@x"0xD10724DA4FF00345"], _DataSources[@x"0xE2E09A4FA44A0269"][@x"0xF80FECF795EF9E21"][@x"0x79D594675E391090"][@x"0xB1E5E28E4479A274"], _DataSources[@x"0xE2E09A4FA44A0269"][@x"0xF80FECF795EF9E21"][@x"0x79D594675E391090"][@x"0xCC69E02F5722F92D"], _DataSources[@x"0xE2E09A4FA44A0269"][@x"0xF80FECF795EF9E21"][@x"0x79D594675E391090"][@x"0x26C8B98C3AE48EC8"]), false)
+		end,
+		[@x"0xC46AF1CBE996D335"] = function()
+			return LUI.DataSourceInControllerModel.new({
+				@x"0xF71428806887F67D",
+				@x"0xBDA7C5EB6DCB74D2",
+				@x"0xD43BC52CD874BC01",
+				@x"0xC46AF1CBE996D335"
+			}, "")
+		end,
+		[@x"0x53444EC0E83DA128"] = function()
+			return LUI.DataSourceInControllerModel.new({
+				@x"0xF71428806887F67D",
+				@x"0xBDA7C5EB6DCB74D2",
+				@x"0xD43BC52CD874BC01",
+				@x"0x53444EC0E83DA128"
+			}, "")
+		end,
+		[@x"0x5A09B0DD9D8289C1"] = require(@a"0x0DF0D48F418A92E0"),
+		GetModel = function()
+			return function(arg_6_0, arg_6_1)
+				return LUI.DataSourceInGlobalModel.new({
+					@x"0xF71428806887F67D",
+					@x"0xBDA7C5EB6DCB74D2",
+					@x"0xD43BC52CD874BC01"
+				}):GetModel(arg_6_1)
+			end
+		end
+	})
+end
+
+DatasourceUtils[@x"0x7958D2D30FA3DF5A"](@a"0x686818491657902B", var_0_0, {
+	@x"0xF71428806887F67D",
+	@x"0xBDA7C5EB6DCB74D2",
+	@x"0xD43BC52CD874BC01"
+})
+
+return var_0_0

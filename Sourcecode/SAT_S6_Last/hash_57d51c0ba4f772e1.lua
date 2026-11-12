@@ -1,0 +1,70 @@
+modulexhash(..., package.seeall)
+
+States = {
+	[@x"0x7AD14C6E7156B923"] = function(arg_1_0, arg_1_1)
+		local function var_1_0(arg_2_0, arg_2_1)
+			return
+		end
+
+		arg_1_0[@x"0x25F756282AE417BC"]:RegisterAnimationSequence(@x"0x089C5407B545B39A", {
+			11,
+			-112,
+			0,
+			12,
+			88,
+			0,
+			35,
+			2,
+			0
+		})
+
+		local function var_1_1(arg_3_0, arg_3_1)
+			arg_3_0[@x"0x25F756282AE417BC"]:AnimateSequence(@x"0x089C5407B545B39A")
+		end
+
+		arg_1_0[@x"0x949D85F0EF1CEC84"] = {
+			[@x"0xDEF6C3AB55C07BEF"] = var_1_0,
+			[@x"0x089C5407B545B39A"] = var_1_1
+		}
+		arg_1_0[@x"0x1D97E59A206E4A54"] = {
+			[@x"0x089C5407B545B39A"] = 0,
+			[@x"0xDEF6C3AB55C07BEF"] = 0
+		}
+	end
+}
+
+function LobbyTeamSwitcher(arg_4_0, arg_4_1)
+	local var_4_0 = LUI
+	local var_4_1 = MenuBuilder
+	local var_4_2 = var_4_0.UIButton.new()
+
+	var_4_2:SetAnchorsAndPosition(0, 1, 0, 1, 0, 250, 0, 30)
+
+	var_4_2.id = @x"0x7D7631DF23504E75"
+	var_4_2[@x"0x6BD5D934D3CD91E5"] = States
+
+	local var_4_3 = arg_4_1 and arg_4_1.controllerIndex
+	local var_4_4 = var_4_0.ValidateControllerIndex(var_4_2, var_4_3)
+	local var_4_5
+	local var_4_6 = var_4_0.UIStyledText.new()
+
+	var_4_6[@x"0x08B72E07B55C3AC0"] = @x"0x25F756282AE417BC"
+
+	var_4_6:SetRGB(SWATCHES[@x"0xE4DF62CF810D16C2"][@x"0x0CC44970C8397929"], 0)
+	var_4_6:setText(Engine[@x"0xAED84C33EC5F01EA"](@a"0x1E32C146B2A4B194"), 0)
+	var_4_6:SetFont(FONT_HANDLE.PrimaryRegular)
+	var_4_6:SetFontSize(20 * _PT)
+	var_4_6:SetMinFontSize(18 * _PT)
+	var_4_6:SetWordWrap(true)
+	var_4_6:SetAlignment(0)
+	var_4_6:SetVerticalAlignment(1)
+	var_4_6:SetAnchorsAndPosition(0.5, 0.5, 0.5, 0.5, -120, 125, -10, 10)
+	var_4_2:addElement(var_4_6)
+
+	var_4_2[@x"0x25F756282AE417BC"] = var_4_6
+
+	return var_4_2
+end
+
+MenuBuilder.registerType(@x"0x7D7631DF23504E75", LobbyTeamSwitcher)
+LockTable(_M)

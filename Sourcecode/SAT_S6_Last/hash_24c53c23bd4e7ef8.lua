@@ -1,0 +1,54 @@
+local function var_0_0()
+	return Lazy.Table.new({
+		[@x"0xDBFF4CC56C2092F0"] = function()
+			return LUI.AggregateDataSource.new(_DataSources[@x"0x2DA4734042348C9B"], {
+				_DataSources[@x"0xF71428806887F67D"][@x"0x1CCAE3B6EF72F533"][@x"0x3FBBA70C15C28BA9"][@x"0xA661661DD52B9906"][@x"0x83CF8E8F9081468B"]
+			}, {
+				@x"0xF71428806887F67D",
+				@x"0x1CCAE3B6EF72F533",
+				@x"0x3FBBA70C15C28BA9",
+				@x"0xA661661DD52B9906",
+				@x"0xDBFF4CC56C2092F0"
+			}, Lobby[@x"0x9C4F784AA5CE135F"][@x"0x89F396C3F6914C81"](_DataSources[@x"0xF71428806887F67D"][@x"0x1CCAE3B6EF72F533"][@x"0x3FBBA70C15C28BA9"][@x"0xA661661DD52B9906"][@x"0x83CF8E8F9081468B"], false), @a"0x0000000000000000")
+		end,
+		[@x"0x83CF8E8F9081468B"] = function()
+			return LUI.DataSourceInControllerModel.new({
+				@x"0xF71428806887F67D",
+				@x"0x1CCAE3B6EF72F533",
+				@x"0x3FBBA70C15C28BA9",
+				@x"0xA661661DD52B9906",
+				@x"0x83CF8E8F9081468B"
+			}, "")
+		end,
+		[@x"0xC4BCADBA8E631B86"] = function()
+			return LUI.AggregateDataSource.new(_DataSources[@x"0x2DA4734042348C9B"], {
+				_DataSources[@x"0xF71428806887F67D"][@x"0x1CCAE3B6EF72F533"][@x"0x3FBBA70C15C28BA9"][@x"0xA661661DD52B9906"][@x"0x83CF8E8F9081468B"]
+			}, {
+				@x"0xF71428806887F67D",
+				@x"0x1CCAE3B6EF72F533",
+				@x"0x3FBBA70C15C28BA9",
+				@x"0xA661661DD52B9906",
+				@x"0xC4BCADBA8E631B86"
+			}, MP[@x"0xCF33DDEDBB8A7EA3"](_DataSources[@x"0xF71428806887F67D"][@x"0x1CCAE3B6EF72F533"][@x"0x3FBBA70C15C28BA9"][@x"0xA661661DD52B9906"][@x"0x83CF8E8F9081468B"]), @a"0x0000000000000000")
+		end,
+		GetModel = function()
+			return function(arg_6_0, arg_6_1)
+				return LUI.DataSourceInGlobalModel.new({
+					@x"0xF71428806887F67D",
+					@x"0x1CCAE3B6EF72F533",
+					@x"0x3FBBA70C15C28BA9",
+					@x"0xA661661DD52B9906"
+				}):GetModel(arg_6_1)
+			end
+		end
+	})
+end
+
+DatasourceUtils[@x"0x7958D2D30FA3DF5A"](@a"0x24C53C23BD4E7EF8", var_0_0, {
+	@x"0xF71428806887F67D",
+	@x"0x1CCAE3B6EF72F533",
+	@x"0x3FBBA70C15C28BA9",
+	@x"0xA661661DD52B9906"
+})
+
+return var_0_0

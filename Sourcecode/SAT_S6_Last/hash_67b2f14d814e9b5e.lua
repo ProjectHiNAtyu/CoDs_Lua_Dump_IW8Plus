@@ -1,0 +1,11 @@
+HANDHELD = HANDHELD or {}
+HANDHELD[@x"0xA28BFDD0F2D75AAB"] = function()
+	if not HANDHELD[@x"0x3B97BA4258C1815F"]() then
+		return false
+	end
+
+	return not Dvar[@x"0xC9E5BE3B4BBA4E0E"](@d"0x7B0F3CF0DC570188")
+end
+HANDHELD[@x"0x3B97BA4258C1815F"] = function()
+	return Dvar[@x"0xC9E5BE3B4BBA4E0E"](@d"0x14BED78665FAC83F")
+end

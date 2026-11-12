@@ -1,0 +1,49 @@
+local function var_0_0()
+	return Lazy.Table.new({
+		[@x"0xF9698CD1DFD07974"] = require(@a"0x27EBD45965486CF2"),
+		[@x"0xFF88DF5BA59BF1E2"] = require(@a"0x5475A47CCD24B190"),
+		[@x"0x206FE1135CC0BA90"] = require(@a"0x3BAE01775097F15E"),
+		[@x"0xC9C32A2EABBDD1BA"] = require(@a"0x16AB93AEEDC1F5F4"),
+		[@x"0x5EEE2A81B1E214FF"] = require(@a"0x3E918B6587939769"),
+		[@x"0xEC0BD4503D778791"] = function()
+			return LUI.AggregateDataSource.new(_DataSources[@x"0x2DA4734042348C9B"], {
+				_DataSources[@x"0x65BD4931568B0AF6"][@x"0x294FA1B3F0F5F070"][@x"0x48AD788951B8658E"][@x"0x191B4B484A813C70"][@x"0x7F714576D083BB4B"][@x"0x0BB7A920A10A171C"]
+			}, {
+				@x"0x65BD4931568B0AF6",
+				@x"0x294FA1B3F0F5F070",
+				@x"0x48AD788951B8658E",
+				@x"0x191B4B484A813C70",
+				@x"0xA70154392CD3D963",
+				@x"0xEC0BD4503D778791"
+			}, DETAILED_WEAPON_STATS[@x"0x388EED2767C01FFA"]("weaponMaxDamage", _DataSources[@x"0x65BD4931568B0AF6"][@x"0x294FA1B3F0F5F070"][@x"0x48AD788951B8658E"][@x"0x191B4B484A813C70"][@x"0x7F714576D083BB4B"][@x"0x0BB7A920A10A171C"]), nil)
+		end,
+		[@x"0x1D307DE59CB7D51B"] = function()
+			return LUI.AliasDataSource.new(_DataSources[@x"0x65BD4931568B0AF6"][@x"0x294FA1B3F0F5F070"][@x"0x48AD788951B8658E"][@x"0x191B4B484A813C70"][@x"0x53917E5B110785E4"][@x"0xB62335ED328FBF0C"])
+		end,
+		[@x"0xBF800B5B78C275F7"] = require(@a"0x53E0B9FF0F4B1AC9"),
+		[@x"0x4F6125EA6714BBC7"] = require(@a"0x2C1A1981347C5895"),
+		[@x"0x5620CB971F15F621"] = require(@a"0x1BD2086709C540B3"),
+		[@x"0xAC34FD05B04DDB24"] = require(@a"0x7314D277E0F3913E"),
+		GetModel = function()
+			return function(arg_5_0, arg_5_1)
+				return LUI.DataSourceInGlobalModel.new({
+					@x"0x65BD4931568B0AF6",
+					@x"0x294FA1B3F0F5F070",
+					@x"0x48AD788951B8658E",
+					@x"0x191B4B484A813C70",
+					@x"0xA70154392CD3D963"
+				}):GetModel(arg_5_1)
+			end
+		end
+	})
+end
+
+DatasourceUtils[@x"0x7958D2D30FA3DF5A"](@a"0x1B175F8F78024C68", var_0_0, {
+	@x"0x65BD4931568B0AF6",
+	@x"0x294FA1B3F0F5F070",
+	@x"0x48AD788951B8658E",
+	@x"0x191B4B484A813C70",
+	@x"0xA70154392CD3D963"
+})
+
+return var_0_0

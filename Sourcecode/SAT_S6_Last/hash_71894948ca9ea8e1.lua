@@ -1,0 +1,2 @@
+requireUnlessHotload(@a"0x40BECE427D423C5B", @x"0x33CFCE74F0B4DF49")
+requireUnlessHotload(@a"0x2B4428A854EB0AFC", @x"0x33CFCE74F0B4DF49")

@@ -1,0 +1,1 @@
+requireUnlessHotload(@a"0x47AD47B5EC3B06DE", @x"0xE53FA15B48F27BAD")

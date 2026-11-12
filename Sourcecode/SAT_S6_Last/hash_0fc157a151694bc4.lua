@@ -1,0 +1,172 @@
+modulexhash(..., package.seeall)
+
+function ret_cer_loot_s5gberet_rangefinder(arg_1_0, arg_1_1)
+	local var_1_0 = ACTIONS
+	local var_1_1 = LUI
+	local var_1_2 = MenuBuilder
+	local var_1_3 = var_1_1.UIElement.new(arg_1_1)
+
+	var_1_3:SetAnchorsAndPosition(0, 1, 0, 1, 0, 64, 0, 64)
+
+	var_1_3.id = @x"0x373A023A71EF3858"
+
+	local var_1_4 = arg_1_1 and arg_1_1.controllerIndex
+	local var_1_5 = var_1_1.ValidateControllerIndex(var_1_3, var_1_4)
+	local var_1_6
+
+	var_1_6 = arg_1_1 and arg_1_1.dataContext
+
+	local var_1_7
+	local var_1_8 = var_1_1.UIImage.new()
+
+	var_1_8[@x"0x08B72E07B55C3AC0"] = @x"0xA4A1027212BB6FBC"
+
+	var_1_8:SetRGB(SWATCHES[@x"0xFAE1075EB26BC96C"][@x"0x89E9BE1960F4C21C"], 0)
+	var_1_8:SetAlpha(0.6, 0)
+	var_1_8:SetDepth(4, 0)
+	var_1_8:SetScale(1.5, 0)
+	var_1_8:setImage(RegisterMaterial(@a"0x0A321B7294991129"), 0)
+	var_1_8:SetBlendMode(BLEND_MODE.addWithAlpha)
+	var_1_8:SetAnchorsAndPosition(0.5, 0.5, 0.5, 0.5, -5, 5, -4.5, 4.5)
+	var_1_3:addElement(var_1_8)
+
+	var_1_3[@x"0xA4A1027212BB6FBC"] = var_1_8
+
+	local var_1_9
+	local var_1_10 = var_1_1.UIImage.new()
+
+	var_1_10[@x"0x08B72E07B55C3AC0"] = @x"0x9A7CE19BAA54C278"
+
+	var_1_10:SetRGB(SWATCHES[@x"0xFAE1075EB26BC96C"][@x"0x89E9BE1960F4C21C"], 0)
+	var_1_10:SetAlpha(0.4, 0)
+	var_1_10:SetScale(1.5, 0)
+	var_1_10:setImage(RegisterMaterial(@a"0x746BEB74B251C283"), 0)
+	var_1_10:SetBlendMode(BLEND_MODE.addWithAlpha)
+	var_1_10:SetAnchorsAndPosition(0.5, 0.5, 0.5, 0.5, -5, 5, -5, 5)
+	var_1_3:addElement(var_1_10)
+
+	var_1_3[@x"0x9A7CE19BAA54C278"] = var_1_10
+
+	local var_1_11
+	local var_1_12 = var_1_1.UIImage.new()
+
+	var_1_12[@x"0x08B72E07B55C3AC0"] = @x"0x4C5803D8A5526C67"
+
+	var_1_12:SetRGB(16776661, 0)
+	var_1_12:SetAlpha(0.6, 0)
+	var_1_12:SetScale(1.5, 0)
+	var_1_12:setImage(RegisterMaterial(@a"0x0A32247294992074"), 0)
+	var_1_12:SetBlendMode(BLEND_MODE.addWithAlpha)
+	var_1_12:SetAnchorsAndPosition(0.5, 0.5, 0.5, 0.5, -5, 5, -5, 5)
+	var_1_3:addElement(var_1_12)
+
+	var_1_3[@x"0x4C5803D8A5526C67"] = var_1_12
+
+	local var_1_13
+	local var_1_14 = var_1_1.UIImage.new()
+
+	var_1_14[@x"0x08B72E07B55C3AC0"] = @x"0xF9DD09ADF5DED563"
+
+	var_1_14:SetRGB(SWATCHES[@x"0xFAE1075EB26BC96C"][@x"0x89E9BE1960F4C21C"], 0)
+	var_1_14:SetAlpha(0.2, 0)
+	var_1_14:SetScale(1.5, 0)
+	var_1_14:setImage(RegisterMaterial(@a"0x746BEB74B251C283"), 0)
+	var_1_14:SetBlendMode(BLEND_MODE.multiply)
+	var_1_14:SetAnchorsAndPosition(0.5, 0.5, 0.5, 0.5, -5, 5, -5, 5)
+	var_1_3:addElement(var_1_14)
+
+	var_1_3[@x"0xF9DD09ADF5DED563"] = var_1_14
+
+	local var_1_15
+	local var_1_16 = var_1_1.UIImage.new()
+
+	var_1_16[@x"0x08B72E07B55C3AC0"] = @x"0x2AB612888528489A"
+
+	var_1_16:SetRGB(0, 0)
+	var_1_16:setImage(RegisterMaterial(@a"0x3F2B1514F462F3DA"), 0)
+	var_1_16:SetAnchorsAndPosition(0, 1, 0, 1, -43, 32, 32.5, 107.5)
+	var_1_3:addElement(var_1_16)
+
+	var_1_3[@x"0x2AB612888528489A"] = var_1_16
+
+	local var_1_17
+	local var_1_18 = var_1_1.UIImage.new()
+
+	var_1_18[@x"0x08B72E07B55C3AC0"] = @x"0xBBAA2BFA43737FAA"
+
+	var_1_18:SetRGB(0, 0)
+	var_1_18:setImage(RegisterMaterial(@a"0x3F2B1514F462F3DA"), 0)
+	var_1_18:SetAnchorsAndPosition(0, 1, 0, 1, -43, 32, 31.5, -43.5)
+	var_1_3:addElement(var_1_18)
+
+	var_1_3[@x"0xBBAA2BFA43737FAA"] = var_1_18
+
+	local var_1_19
+	local var_1_20 = var_1_1.UIImage.new()
+
+	var_1_20[@x"0x08B72E07B55C3AC0"] = @x"0xBBAA25FA43737578"
+
+	var_1_20:SetRGB(0, 0)
+	var_1_20:setImage(RegisterMaterial(@a"0x3F2B1514F462F3DA"), 0)
+	var_1_20:SetAnchorsAndPosition(0, 1, 0, 1, 107, 32, 32.5, 107.5)
+	var_1_3:addElement(var_1_20)
+
+	var_1_3[@x"0xBBAA25FA43737578"] = var_1_20
+
+	local var_1_21
+	local var_1_22 = var_1_1.UIImage.new()
+
+	var_1_22[@x"0x08B72E07B55C3AC0"] = @x"0xBBAA2CFA4373815D"
+
+	var_1_22:SetRGB(0, 0)
+	var_1_22:setImage(RegisterMaterial(@a"0x3F2B1514F462F3DA"), 0)
+	var_1_22:SetAnchorsAndPosition(0, 1, 0, 1, 107, 32, 31.5, -43.5)
+	var_1_3:addElement(var_1_22)
+
+	var_1_3[@x"0xBBAA2CFA4373815D"] = var_1_22
+
+	local var_1_23
+	local var_1_24 = var_1_1.UIImage.new()
+
+	var_1_24[@x"0x08B72E07B55C3AC0"] = @x"0xB381D72E3A7CFF0E"
+
+	var_1_24:SetRGB(1579032, 0)
+	var_1_24:SetPixelGridEnabled(true)
+	var_1_24:SetPixelGridContrast(0.5, 0)
+	var_1_24:SetPixelGridBlockWidth(2, 0)
+	var_1_24:SetPixelGridBlockHeight(2, 0)
+	var_1_24:SetPixelGridGutterWidth(1, 0)
+	var_1_24:SetPixelGridGutterHeight(1, 0)
+	var_1_24:SetAnchorsAndPosition(0, 1, 0, 1, -164, -37, -151.01, -119.01)
+	var_1_3:addElement(var_1_24)
+
+	var_1_3[@x"0xB381D72E3A7CFF0E"] = var_1_24
+
+	local var_1_25
+	local var_1_26 = var_1_1.UIText.new()
+
+	var_1_26[@x"0x08B72E07B55C3AC0"] = @x"0x1D5DA12A89E90BCB"
+
+	var_1_26:SetRGB(16711680, 0)
+	var_1_26:SetScale(-0.25, 0)
+	var_1_26:SetFont(FONT_HANDLE.TertiaryLight)
+	var_1_26:SetFontSize(36 * _PT)
+	var_1_26:SetMinFontSize(36 * _PT)
+	var_1_26:SetWordWrap(false)
+	var_1_26:SetAlignment(1)
+	var_1_26:SetVerticalAlignment(1)
+	var_1_26:SetAnchorsAndPosition(0, 1, 0, 1, -134, -66, -335.01, 65)
+	var_1_3:addElement(var_1_26)
+
+	var_1_3[@x"0x1D5DA12A89E90BCB"] = var_1_26
+
+	_DataSources[@x"0x08A25107B54A1A2F"][@x"0x4580FAB03B7EB9C0"][@x"0xA55A4E6DE0BB623A"][@x"0x4018863755F9D7AC"]:AddSubscriber(var_1_3, var_1_5, function(arg_2_0, arg_2_1)
+		arg_2_1[@x"0x1D5DA12A89E90BCB"]:setText(arg_2_0)
+	end)
+	RETICLE[@x"0x0F17034C04D12044"](var_1_3)
+
+	return var_1_3
+end
+
+MenuBuilder.registerType(@x"0x373A023A71EF3858", ret_cer_loot_s5gberet_rangefinder)
+LockTable(_M)

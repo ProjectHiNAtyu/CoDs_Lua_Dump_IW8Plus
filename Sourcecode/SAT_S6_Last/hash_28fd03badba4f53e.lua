@@ -1,0 +1,47 @@
+local function var_0_0()
+	return Lazy.Table.new({
+		[@x"0xF0BE9153F1D5DD76"] = function()
+			return LUI.AggregateDataSource.new(_DataSources[@x"0x2DA4734042348C9B"], {
+				_DataSources[@x"0x08A25107B54A1A2F"][@x"0xE2E09A4FA44A0269"][@x"0xA042AB53F67E07C0"][@x"0x4190E0EA5325B89D"]
+			}, {
+				@x"0xA042AB53F67E07C0",
+				@x"0x4190E0EA5325B89D",
+				@x"0xF0BE9153F1D5DD76"
+			}, TELEMETRY[@x"0x296497AB83D339FB"](_DataSources[@x"0x08A25107B54A1A2F"][@x"0xE2E09A4FA44A0269"][@x"0xA042AB53F67E07C0"][@x"0x4190E0EA5325B89D"], 60, 100), 0)
+		end,
+		[@x"0x7CE4FD9430E80CEA"] = function()
+			return LUI.AggregateDataSource.new(_DataSources[@x"0x2DA4734042348C9B"], {
+				_DataSources[@x"0x08A25107B54A1A2F"][@x"0xE2E09A4FA44A0269"][@x"0xA042AB53F67E07C0"][@x"0x4190E0EA5325B89D"],
+				_DataSources[@x"0xA042AB53F67E07C0"][@x"0x4190E0EA5325B89D"][@x"0xF0BE9153F1D5DD76"]
+			}, {
+				@x"0xA042AB53F67E07C0",
+				@x"0x4190E0EA5325B89D",
+				@x"0x7CE4FD9430E80CEA"
+			}, TELEMETRY[@x"0xE81E87D1A9BE6606"](_DataSources[@x"0x08A25107B54A1A2F"][@x"0xE2E09A4FA44A0269"][@x"0xA042AB53F67E07C0"][@x"0x4190E0EA5325B89D"], @a"0x10BEB8E8D77A64CA", @a"0x3B94F00F26C3CBC2", false, false, _DataSources[@x"0xA042AB53F67E07C0"][@x"0x4190E0EA5325B89D"][@x"0xF0BE9153F1D5DD76"], 2), "")
+		end,
+		[@x"0x512B4B435E30C025"] = function()
+			return LUI.AggregateDataSource.new(_DataSources[@x"0x2DA4734042348C9B"], {
+				_DataSources[@x"0x08A25107B54A1A2F"][@x"0xE2E09A4FA44A0269"][@x"0xA042AB53F67E07C0"][@x"0x4190E0EA5325B89D"]
+			}, {
+				@x"0xA042AB53F67E07C0",
+				@x"0x4190E0EA5325B89D",
+				@x"0x512B4B435E30C025"
+			}, TELEMETRY[@x"0x4442A1E9214CB863"](_DataSources[@x"0x08A25107B54A1A2F"][@x"0xE2E09A4FA44A0269"][@x"0xA042AB53F67E07C0"][@x"0x4190E0EA5325B89D"]), false)
+		end,
+		GetModel = function()
+			return function(arg_6_0, arg_6_1)
+				return LUI.DataSourceInGlobalModel.new({
+					@x"0xA042AB53F67E07C0",
+					@x"0x4190E0EA5325B89D"
+				}):GetModel(arg_6_1)
+			end
+		end
+	})
+end
+
+DatasourceUtils[@x"0x7958D2D30FA3DF5A"](@a"0x28FD03BADBA4F53E", var_0_0, {
+	@x"0xA042AB53F67E07C0",
+	@x"0x4190E0EA5325B89D"
+})
+
+return var_0_0
